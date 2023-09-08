@@ -9,3 +9,5 @@ Coloured move types in battle.
 Middle battle evolutions.
 Better Reflections
 Flying Taxi in each Pokémon Centre
+
+#Features
