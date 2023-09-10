@@ -1,11 +1,11 @@
 # Version 0.2
-## Version 0.2.1
+## Version 0.2.1 - The Purple Lapras
 * [ ] Add Purple Lapras Story
 * [ ] Recolour Lapras
 * [ ] Recolour Rayquaza
 * [ ] Recolour Snorlax
 
-## Version 0.2
+## Version 0.2 - Nomenclature
 * [ ] Write new scripts for Borea Glade and SelenicSpirit
 * [ ] Rename Sky Pillar
 * [ ] Rename Terra Cave
@@ -14,36 +14,36 @@
 * [ ] Recolour Balance Badge
 
 # Version 0.1
-## Version 0.1.5
+## Version 0.1.5 - In Game Clock & Flying Taxi
 * [x] Add clock to start menu
 * [x] Increase RTC speed to 1 minute every 60 frames (roughly 1 second)
 * [x] Add Flying Taxi
 * [x] Add type colouring for move effectiveness in battle
 * [x] Fixed Warps
 
-## Version 0.1.4
+## Version 0.1.4 - QoL
 * [x] Update Pokémon logo on main menu
 * [x] Update Menu Boxes
 * [x] Update Message Boxes
 * [x] Include flag to show "Lanette's PC" (currently set to off)
 * [x] Add better reflections
 
-## Version 0.1.3
+## Version 0.1.3 - Borea Map
 * [x] Rename Littleroot Town to Borea Glade
 * [x] Expand Borea Glade
 * [x] Add Splenic Spirit
 
-## Version 0.1.2
+## Version 0.1.2 - QoL
 * [x] Reorder PC Options
 * [x] Nickname Pokémon from the summary screen
 * [x] Show Pokémon that are switching out
 * [x] Add EXP Multiplier to the daycare (currently x2)
 
-## Version 0.1.1
+## Version 0.1.1 - QoL
 * [x] Add automatic lowercase in naming
 * [x] Add mid-battle evolutions
 
-## Version 0.1
+## Version 0.1 - Nomenclature
 * [x] Update Author
 * [x] Update Game Title
 * [x] Shorten Opening Cutscene
