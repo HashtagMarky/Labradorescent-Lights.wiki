@@ -1,5 +1,5 @@
 # Version 0.2
-## Version 0.2.1 - The Purple Lapras
+## Version 0.2.1 - Purple Lapras
 * [ ] Add Purple Lapras Story
 * [ ] Recolour Lapras
 * [ ] Recolour Rayquaza
