@@ -1,0 +1,1 @@
+This is a walkthrough guide for Pokémon Labradorescent Lights, to be completed to coincide with Version 1.0 release.
