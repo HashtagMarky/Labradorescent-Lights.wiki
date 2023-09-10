@@ -1,6 +1,4 @@
-# Pokémon Labradorescent Lights
- 
-## Game Settings and Quality of Life
+ # Game Settings and Quality of Life
 * Add Viewing Options for other starters after obtaining the Labradorite Badge.
 * Gift ‘Special’ Pokémon from out of region.
 * Upgraded Battle Engine.
@@ -24,7 +22,7 @@
 
 
  
-## Pokémon
+# Pokémon
 * All POKéMON in Generation VIII.
   * Starters & Notable Mentions:
     * #0854, #0855, #???? – Sinistea, Polteageist, Poltchageist – Starter
@@ -44,8 +42,8 @@
 
 
  
-## Story
-### Aurora Borealis
+# Story
+## Aurora Borealis
 * Team Magma want to reawaken Groundon and increase the landmass and increase the amount of Red Carnelian. Team Aqua want to reawaken Kyogre and decrease landmass and increase the amount of Aquamarine.
   * Carnelian Orb – Stolen From SelenicSpirit – Causes Primal Reversion for Groundon
     * Said that it can help reduces thirst in humans (drought), but Groundon uses this to help create massive droughts.
@@ -63,7 +61,7 @@
   * “The Sky High POKéMON known as RAYQUAZA guards over the region. It is said that it causes a phenomenon known as the Aurora Borealis when it flies overhead, and the lights it created are said to have become trapped in <region>’s very geology.”
 
  
-### Samuel & Lauren
+## Samuel & Lauren
 * Expanded player home, include space for Lauren/Samuel & Diancie/Infernape. May include Sableye/Mega Absol.
 * SelenicSpirit, run by shop worker until after Labradorite Badge is obtained.
   * Dialogue explains that it then gets fully opened, as previously is just open to the player.
@@ -88,7 +86,7 @@
 * SelenicSpirit is now run by Lauren instead, and Samuel takes the place of Lauren at home.
 
  
-### The Purple Lapras
+## The Purple Lapras
 * On TV in players house at the start of the game:
   * “Its high intelligence enables it to understand human speech and it was known to ferry people on its back. Despite this, it is a POKéMON that has now been overhunted almost to extinction. The ‘Purple Lapras’, a child who lost her own family, has been hunted by many and is one of the last of its kind.”  
 * Lapras cry when Player leaves home.
