@@ -1,17 +1,17 @@
 # Version 0.2
 ## Version 0.2.1 - Purple Lapras
 * [ ] Add Purple Lapras Story
-* [ ] Recolour Lapras
-* [ ] Recolour Rayquaza
-* [ ] Recolour Snorlax
 
 ## Version 0.2 - Nomenclature
 * [ ] Write new scripts for Borea Glade and SelenicSpirit
-* [ ] Rename Sky Pillar
-* [ ] Rename Terra Cave
-* [ ] Rename Marine Cave
+* [x] Rename Sky Pillar
+* [x] Rename Terra Cave
+* [x] Rename Marine Cave
 * [ ] Rename Balance Badge to Labradorite Badge
 * [ ] Recolour Balance Badge
+* [ ] Recolour Lapras
+* [ ] Recolour Rayquaza
+* [ ] Recolour Snorlax
 
 # Version 0.1
 ## Version 0.1.5 - In Game Clock
