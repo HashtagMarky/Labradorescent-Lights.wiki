@@ -14,9 +14,11 @@
 * [ ] Recolour Balance Badge
 
 # Version 0.1
-## Version 0.1.5 - In Game Clock & Flying Taxi
+## Version 0.1.5 - In Game Clock
 * [x] Add clock to start menu
 * [x] Increase RTC speed to 1 minute every 60 frames (roughly 1 second)
+
+## Version 0.1.5 - Flying Taxi
 * [x] Add Flying Taxi
 * [x] Add type colouring for move effectiveness in battle
 * [x] Fixed Warps
