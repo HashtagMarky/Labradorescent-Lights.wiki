@@ -6,15 +6,16 @@
 * [ ] Add Purple Lapras Story
 
 ## Version 0.2 - Nomenclature
+* [ ] Update Title Version
+* [ ] Poryscript Install & Script Conversion
 * [x] Rename Sky Pillar
 * [x] Rename Terra Cave
 * [x] Rename Marine Cave
 * [x] Rename Balance Badge to Labradorite Badge
 * [ ] ~~Recolour Balance Badge~~
-
 * [x] Recolour Lapras
 * [x] Recolour Rayquaza
-* [ ] Recolour Snorlax
+* [x] Recolour Snorlax
 
 # Version 0.1
 ## Version 0.1.5 - In Game Clock
