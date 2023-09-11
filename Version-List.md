@@ -10,8 +10,8 @@
 * [ ] Update Oldie Flying Taxi Flag
 
 ## Version 0.2 - Nomenclature
-* [ ] Update Title Version
-* [ ] Poryscript Install & Script Conversion
+* [x] Update Title Version
+* [x] Poryscript Install & Script Conversion
 * [x] Rename Sky Pillar
 * [x] Rename Terra Cave
 * [x] Rename Marine Cave
