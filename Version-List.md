@@ -1,6 +1,8 @@
 # Version 0.2
 ## Version 0.2.1 - Purple Lapras
 * [ ] Write new scripts for Borea Glade and SelenicSpirit
+* [ ] Update Borea Glade Map
+* [ ] Update Rayquaza Statue
 * [ ] Add Purple Lapras Story
 
 ## Version 0.2 - Nomenclature
