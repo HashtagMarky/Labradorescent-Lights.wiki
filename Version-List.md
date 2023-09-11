@@ -7,10 +7,10 @@
 * [x] Rename Sky Pillar
 * [x] Rename Terra Cave
 * [x] Rename Marine Cave
-* [ ] Rename Balance Badge to Labradorite Badge
+* [x] Rename Balance Badge to Labradorite Badge
 * [ ] Recolour Balance Badge
-* [ ] Recolour Lapras
-* [ ] Recolour Rayquaza
+* [x] Recolour Lapras
+* [x] Recolour Rayquaza
 * [ ] Recolour Snorlax
 
 # Version 0.1
