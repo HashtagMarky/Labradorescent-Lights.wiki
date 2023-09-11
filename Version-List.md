@@ -1,9 +1,9 @@
 # Version 0.2
 ## Version 0.2.1 - Purple Lapras
+* [ ] Write new scripts for Borea Glade and SelenicSpirit
 * [ ] Add Purple Lapras Story
 
 ## Version 0.2 - Nomenclature
-* [ ] Write new scripts for Borea Glade and SelenicSpirit
 * [x] Rename Sky Pillar
 * [x] Rename Terra Cave
 * [x] Rename Marine Cave
