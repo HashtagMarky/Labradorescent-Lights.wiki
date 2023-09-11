@@ -1,9 +1,13 @@
 # Version 0.2
-## Version 0.2.1 - Purple Lapras
+## Version 0.2.2 - Purple Lapras
+* [ ] Add Purple Lapras Story
+
+## Version 0.2.1 - Script Writing
 * [ ] Write new scripts for Borea Glade and SelenicSpirit
 * [ ] Update Borea Glade Map
 * [ ] Update Rayquaza Statue
-* [ ] Add Purple Lapras Story
+* [ ] Update Flying Taxi Script
+* [ ] Update Oldie Flying Taxi Flag
 
 ## Version 0.2 - Nomenclature
 * [ ] Update Title Version
