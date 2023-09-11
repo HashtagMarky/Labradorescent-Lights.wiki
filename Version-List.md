@@ -8,7 +8,8 @@
 * [x] Rename Terra Cave
 * [x] Rename Marine Cave
 * [x] Rename Balance Badge to Labradorite Badge
-* [ ] Recolour Balance Badge
+* [ ] ~~Recolour Balance Badge~~
+
 * [x] Recolour Lapras
 * [x] Recolour Rayquaza
 * [ ] Recolour Snorlax
