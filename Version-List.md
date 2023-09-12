@@ -3,11 +3,11 @@
 * [ ] Add Purple Lapras Story
 
 ## Version 0.2.1 - Script Writing
-* [ ] Write new scripts for Borea Glade and SelenicSpirit
-* [ ] Update Borea Glade Map
-* [ ] Update Rayquaza Statue
-* [ ] Update Flying Taxi Script
-* [ ] Update Oldie Flying Taxi Flag
+* [x] Write new scripts for Borea Glade and SelenicSpirit
+* [x] Update Borea Glade Map
+* [x] Update Rayquaza Statue
+* [x] Update Flying Taxi Script
+* [x] Update Oldale Flying Taxi Flag
 
 ## Version 0.2 - Nomenclature
 * [x] Update Title Version
