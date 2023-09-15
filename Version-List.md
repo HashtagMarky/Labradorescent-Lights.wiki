@@ -1,5 +1,5 @@
 # Version 0.x
-##  Version 0.x.0 - Purple Lapras
+##  Version 0.x.x - Purple Lapras
 * [ ] Add Purple Lapras Sprite
 * [ ] Add flags for dialogue options and Lapras
 * [ ] Add sighting in Slateport
