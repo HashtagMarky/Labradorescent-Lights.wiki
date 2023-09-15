@@ -34,7 +34,7 @@
 * [x] Update Rayquaza Statue
 * [x] Update Flying Taxi Script
 * [x] Update Oldale Flying Taxi Flag
-* [x] Add beginnings Purple Lapras Story
+* [x] Add Lapras cries when in Borea
 
 ## Version 0.2.0 - Nomenclature
 * [x] Update Title Version
