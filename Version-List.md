@@ -8,6 +8,12 @@
 * [ ] Lapras Encounter in Borea (with Blue there)
 
 # Version 0.4
+## Version 0.4.1 - Battle Quality
+* [ ] Add Ability Pop-Up in Battle
+* [ ] Add Pokéball Button Press in Battle
+* [ ] Add Press B to run from battle
+* [ ] Add Press B to not learn moves
+
 ## Version 0.4.0 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
