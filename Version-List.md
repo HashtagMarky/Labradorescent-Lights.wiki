@@ -23,6 +23,7 @@
 
 # Version 0.3
 ## Version 0.3.0 - Munchlax Egg Gift
+* [ ] Update Title Version
 * [x] Add ability Deep Slumber
 * [x] Add Petalburg Clearing
 * [ ] Add Snorlax Blocking Path
@@ -102,5 +103,6 @@
 ## Version 0.1.0 - Nomenclature
 * [x] Update Author
 * [x] Update Game Title
+* [x] Update Title Version
 * [x] Shorten Opening Cutscene
 * [x] Replace Professor Birch's Lotad with Snorlax
