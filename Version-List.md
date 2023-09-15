@@ -6,6 +6,7 @@
 * [ ] Have sing then cause black/whiteout
 * [ ] Blue Conversation in Pokemon Centre or Outside It
 * [ ] Lapras Encounter in Borea (with Blue there)
+* [ ] Replace Surf Blob with Lapras
 
 # Version 0.4
 ## Version 0.4.1 - Battle Quality
