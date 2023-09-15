@@ -22,9 +22,7 @@
 * [ ] Add battle background for Labradorescent Lights
 
 # Version 0.3
-
 ## Version 0.3.0 - Munchlax Egg Gift
-* [ ] Rename the Professor Birch to Professor Ignatius
 * [x] Add ability Deep Slumber
 * [x] Add Petalburg Clearing
 * [ ] Add Snorlax Blocking Path
@@ -37,6 +35,9 @@
 * [ ] Add Egg Gift
 
 # Version 0.2
+## Version 0.2.3 - Nomenclature
+* [x] Rename the Professor Birch to Professor Ignatius
+* [x] Rewrite remnant Littleroot Scripts
 
 ## Version 0.2.2 - The Purple Lapras (Part 1)
 * [x] Add Lapras cries when in Borea
