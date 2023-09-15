@@ -84,4 +84,4 @@
 * [x] Update Author
 * [x] Update Game Title
 * [x] Shorten Opening Cutscene
-* [x] Replace Professor Birch's Load with Snorlax
+* [x] Replace Professor Birch's Lotad with Snorlax
