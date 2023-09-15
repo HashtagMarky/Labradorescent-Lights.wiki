@@ -7,11 +7,15 @@
 * [ ] Blue Conversation in Pokemon Centre or Outside It
 * [ ] Lapras Encounter in Borea (with Blue there)
 
-# Version 0.3
-
-## Version 0.3.1 - Labradorescent Lights
+# Version 0.4
+## Version 0.4.0 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
-* [ ] Add New LAB. LIGHTS weather effect.
+* [ ] Add New LAB. LIGHTS weather effect
+* [ ] Have Air Lock trigger Labradorescent Lights in battle
+* [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
+* [ ] Add battle background for Labradorescent Lights
+
+# Version 0.3
 
 ## Version 0.3.0 - Munchlax Egg Gift
 * [ ] Rename the Professor Birch to Professor Ignatius
