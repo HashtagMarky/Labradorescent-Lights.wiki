@@ -14,7 +14,7 @@
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect.
 
-## Version 0.3 - Munchlax Egg Gift
+## Version 0.3.0 - Munchlax Egg Gift
 * [x] Add ability Deep Slumber
 * [x] Add Petalburg Clearing
 * [ ] Add Snorlax Blocking Path
@@ -36,7 +36,7 @@
 * [x] Update Oldale Flying Taxi Flag
 * [x] Add beginnings Purple Lapras Story
 
-## Version 0.2 - Nomenclature
+## Version 0.2.0 - Nomenclature
 * [x] Update Title Version
 * [x] Poryscript Install & Script Conversion
 * [x] Rename Sky Pillar
@@ -80,7 +80,7 @@
 * [x] Add automatic lowercase in naming
 * [x] Add mid-battle evolutions
 
-## Version 0.1 - Nomenclature
+## Version 0.1.0 - Nomenclature
 * [x] Update Author
 * [x] Update Game Title
 * [x] Shorten Opening Cutscene
