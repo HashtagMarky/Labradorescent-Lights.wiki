@@ -11,7 +11,7 @@
 ## Version 0.4.0 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
-* [ ] Have Air Lock trigger Labradorescent Lights in battle
+* [ ] Have ability trigger weather effect in battle
 * [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
 * [ ] Add battle background for Labradorescent Lights
 
