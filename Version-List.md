@@ -9,12 +9,12 @@
 
 # Version 0.3
 
-## Version 0.3.1 - Key Renames
-* [ ] Rename the Professor Birch to Professor Ignatius
+## Version 0.3.1 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect.
 
 ## Version 0.3.0 - Munchlax Egg Gift
+* [ ] Rename the Professor Birch to Professor Ignatius
 * [x] Add ability Deep Slumber
 * [x] Add Petalburg Clearing
 * [ ] Add Snorlax Blocking Path
