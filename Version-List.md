@@ -1,3 +1,19 @@
+# Version 0.x
+##  Version 0.x.0 - Purple Lapras
+* [ ] Add Purple Lapras Sprite
+* [ ] Add flags for dialogue options and Lapras
+* [ ] Add sighting in Slateport
+* [ ] Have sing then cause black/whiteout
+* [ ] Blue Conversation in Pokemon Centre or Outside It
+* [ ] Lapras Encounter in Borea (with Blue there)
+
+# Version 0.3
+
+## Version 0.3.1 - Key Renames
+* [ ] Rename the Professor Birch to Professor Ignatius
+* [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
+* [ ] Add New LAB. LIGHTS weather effect.
+
 ## Version 0.3 - Munchlax Egg Gift
 * [x] Add ability Deep Slumber
 * [x] Add Petalburg Clearing
@@ -7,6 +23,7 @@
 * [ ] Add Berry Trees
 * [ ] Create Snorlax Sprites
 * [ ] Add Munchlax
+* [ ] Add Munchlax follower
 * [ ] Add Egg Gift
 
 # Version 0.2
