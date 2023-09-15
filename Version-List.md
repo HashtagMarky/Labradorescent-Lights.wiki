@@ -28,13 +28,17 @@
 
 # Version 0.2
 
+## Version 0.2.2 - The Purple Lapras (Part 1)
+* [x] Add Lapras cries when in Borea
+* [x] Add Lapras to Blue's Dialogue
+* [x] Add Lapras hunter in Oldie, with Wife, Child and Interviewer
+
 ## Version 0.2.1 - Script Writing
 * [x] Write new scripts for Borea Glade and SelenicSpirit
 * [x] Update Borea Glade Map
 * [x] Update Rayquaza Statue
 * [x] Update Flying Taxi Script
 * [x] Update Oldale Flying Taxi Flag
-* [x] Add Lapras cries when in Borea
 
 ## Version 0.2.0 - Nomenclature
 * [x] Update Title Version
