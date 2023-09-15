@@ -38,6 +38,10 @@
 ## Version 0.2.3 - Nomenclature
 * [x] Rename the Professor Birch to Professor Ignatius
 * [x] Rewrite remnant Littleroot Scripts
+* [x] Rename Norman to Samuel
+* [ ] Rename/add mentions of MOM/Lauren
+* [ ] Remake Samuel Sprites
+* [ ] Remake Lauren Sprites
 
 ## Version 0.2.2 - The Purple Lapras (Part 1)
 * [x] Add Lapras cries when in Borea
