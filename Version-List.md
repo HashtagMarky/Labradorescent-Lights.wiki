@@ -1,6 +1,15 @@
+## Version 0.3 - Munchlax Egg Gift
+* [x] Add ability Deep Slumber
+* [x] Add Petalburg Clearing
+* [ ] Add Snorlax Blocking Path
+* [ ] Add Professor Dialogue about Snorlax
+* [ ] Add Professor Dialogue at picnic
+* [ ] Add Berry Trees
+* [ ] Create Snorlax Sprites
+* [ ] Add Munchlax
+* [ ] Add Egg Gift
+
 # Version 0.2
-## Version 0.2.2 - Purple Lapras
-* [ ] Add Purple Lapras Story
 
 ## Version 0.2.1 - Script Writing
 * [x] Write new scripts for Borea Glade and SelenicSpirit
@@ -8,6 +17,7 @@
 * [x] Update Rayquaza Statue
 * [x] Update Flying Taxi Script
 * [x] Update Oldale Flying Taxi Flag
+* [x] Add beginnings Purple Lapras Story
 
 ## Version 0.2 - Nomenclature
 * [x] Update Title Version
