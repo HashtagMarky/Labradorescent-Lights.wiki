@@ -23,15 +23,19 @@
 * [ ] Add battle background for Labradorescent Lights
 
 # Version 0.3
+## Version 0.3.1 - Munchlax Egg Gift Patch
+* [x] Fix Snorlax Entrance
+* [ ] Initiate on Clearing Entrance
+
 ## Version 0.3.0 - Munchlax Egg Gift
 * [ ] Update Title Version
 * [x] Add ability Deep Slumber
 * [x] Add Petalburg Clearing
-* [ ] Add Snorlax Blocking Path
-* [ ] Add Professor Dialogue about Snorlax
-* [ ] Add Professor Dialogue at picnic
-* [ ] Add Berry Trees
-* [ ] Create Snorlax Sprites
+* [x] Add Snorlax Blocking Path
+* [x] Add Professor Dialogue about Snorlax
+* [x] Add Professor Dialogue at picnic
+* [x] Add Berry Trees
+* [x] Create Snorlax Sprites
 * [ ] Add Munchlax
 * [ ] Add Munchlax follower
 * [ ] Add Egg Gift
