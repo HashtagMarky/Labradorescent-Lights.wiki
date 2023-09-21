@@ -8,6 +8,9 @@
 * [ ] Lapras Encounter in Borea (with Blue there)
 * [ ] Replace Surf Blob with Lapras
 
+## Version 0.x.x - The Bats
+* [ ] Add the bats
+
 # Version 0.4
 ## Version 0.4.1 - Battle Quality
 * [ ] Add Ability Pop-Up in Battle
