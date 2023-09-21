@@ -9,7 +9,10 @@
 * [ ] Replace Surf Blob with Lapras
 
 ## Version 0.x.x - The Bats
-* [ ] Add the bats
+* [ ] Add ___ Pass
+* [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
+* [ ] Add encounters of ___ in the cave with ability 'Grounded'
+* [ ] Add evolution of ___ with ability that causes form change
 
 # Version 0.4
 ## Version 0.4.1 - Battle Quality
@@ -26,6 +29,12 @@
 * [ ] Add battle background for Labradorescent Lights
 
 # Version 0.3
+## Version 0.3.2 - Flying Taxi Patch
+* [ ] Add variable that decides, flying taxi use
+* [ ] Add taxi man in Borea Glade
+* [ ] Add explanation to for first time use
+* [ ] Change dialogue to be more emotive and smooth
+
 ## Version 0.3.1 - Munchlax Egg Gift Patch
 * [x] Fix Snorlax Entrance
 * [x] Initiate on Clearing Entrance
