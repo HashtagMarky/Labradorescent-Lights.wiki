@@ -28,7 +28,7 @@
 # Version 0.3
 ## Version 0.3.1 - Munchlax Egg Gift Patch
 * [x] Fix Snorlax Entrance
-* [ ] Initiate on Clearing Entrance
+* [x] Initiate on Clearing Entrance
 
 ## Version 0.3.0 - Munchlax Egg Gift
 * [ ] Update Title Version
