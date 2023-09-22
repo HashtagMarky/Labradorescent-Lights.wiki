@@ -35,10 +35,11 @@
 
 # Version 0.3
 ## Version 0.3.2 - Flying Taxi Patch
-* [ ] Add variable that decides, flying taxi use
-* [ ] Add taxi man in Borea Glade
-* [ ] Add explanation to for first time use
-* [ ] Change dialogue to be more emotive and smooth
+* [x] Add variable that decides, flying taxi use
+* [x] Add taxi man in Borea Glade
+* [x] Add explanation to for first time use
+* [x] Change dialogue to be more emotive and smooth
+* [ ] Clean up unavailable dialogue code
 
 ## Version 0.3.1 - Munchlax Egg Gift Patch
 * [x] Fix Snorlax Entrance
