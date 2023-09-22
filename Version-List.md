@@ -8,11 +8,11 @@
 * [ ] Lapras Encounter in Borea (with Blue there)
 * [ ] Replace Surf Blob with Lapras
 
-## Version 0.x.x - The Bats
-* [ ] Add ___ Pass
+## Version 0.x.x - Noctoenix
+* [ ] Add Glade Passage Pass
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
-* [ ] Add encounters of ___ in the cave with ability 'Grounded'
-* [ ] Add evolution of ___ with ability that causes form change
+* [ ] Add encounters of Bolinba in the cave with ability 'Grounded'
+* [ ] Add evolution of Noctoenix with ability that causes form change
 
 ## Version 0.x.x - Extra Pokémon
 * [ ] Add Fennekin Line
@@ -44,6 +44,8 @@
 ## Version 0.3.1 - Munchlax Egg Gift Patch
 * [x] Fix Snorlax Entrance
 * [x] Initiate on Clearing Entrance
+* [x] Differentiate between Oran and Pecha harvest
+* [x] Prevent replanting of berries
 
 ## Version 0.3.0 - Munchlax Egg Gift
 * [ ] Update Title Version
@@ -57,6 +59,7 @@
 * [ ] Add Munchlax
 * [ ] Add Munchlax follower
 * [ ] Add Egg Gift
+* [x] Add Leftovers Gift
 
 # Version 0.2
 ## Version 0.2.3 - Nomenclature
