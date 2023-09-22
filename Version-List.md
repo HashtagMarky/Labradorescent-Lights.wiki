@@ -14,6 +14,11 @@
 * [ ] Add encounters of ___ in the cave with ability 'Grounded'
 * [ ] Add evolution of ___ with ability that causes form change
 
+## Version 0.x.x - Extra Pokémon
+* [ ] Add Fennekin Line
+* [ ] Add Chimchar Line
+* [ ] Add Carbink & Diancie
+
 # Version 0.4
 ## Version 0.4.1 - Battle Quality
 * [ ] Add Ability Pop-Up in Battle
