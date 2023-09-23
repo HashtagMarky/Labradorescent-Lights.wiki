@@ -8,6 +8,12 @@
 * [ ] Lapras Encounter in Borea (with Blue there)
 * [ ] Replace Surf Blob with Lapras
 
+## Version 0.x.x - Extra Pokémon
+* [ ] Add Fennekin Line
+* [ ] Add Chimchar Line
+* [ ] Add Carbink & Diancie
+
+# Version 0.5
 ## Version 0.x.x - Noctoenix
 * [ ] Add Glade Passage
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
@@ -18,24 +24,22 @@
 * [ ] Add evolution of Bolinba to Noctoenix via Item
 * [ ] Add encounters of Bolinba in Glade Passage
 
-## Version 0.x.x - Extra Pokémon
-* [ ] Add Fennekin Line
-* [ ] Add Chimchar Line
-* [ ] Add Carbink & Diancie
-
 # Version 0.4
-## Version 0.4.1 - Battle Quality
-* [ ] Add Ability Pop-Up in Battle
-* [ ] Add Pokéball Button Press in Battle
-* [ ] Add Press B to run from battle
-* [ ] Add Press B to not learn moves
+## Version 0.4.2 - Instrumental Improvements
+* [ ] Add DPPt Music
 
-## Version 0.4.0 - Labradorescent Lights
+## Version 0.4.1 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
 * [ ] Have ability trigger weather effect in battle
 * [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
 * [ ] Add battle background for Labradorescent Lights
+
+## Version 0.4.0 - Battle Quality
+* [ ] Add Ability Pop-Up in Battle
+* [ ] Add Pokéball Button Press in Battle
+* [ ] Add Press B to run from battle
+* [ ] Add Press B to not learn moves
 
 # Version 0.3
 ## Version 0.3.2 - Flying Taxi Patch
@@ -44,6 +48,7 @@
 * [x] Add explanation to for first time use
 * [x] Change dialogue to be more emotive and smooth
 * [ ] Clean up unavailable dialogue code
+* [ ] Create special for flying taxi
 
 ## Version 0.3.1 - Munchlax Egg Gift Patch
 * [x] Fix Snorlax Entrance
@@ -51,6 +56,7 @@
 * [x] Differentiate between Oran and Pecha harvest
 * [x] Prevent replanting of berries
 * [ ] Add Ability Ravenous
+* [ ] Add Munchlax follower sprite
 
 ## Version 0.3.0 - Munchlax Egg Gift
 * [ ] Update Title Version
@@ -62,7 +68,6 @@
 * [x] Add Berry Trees
 * [x] Create Snorlax Sprites
 * [x] Add Munchlax
-* [ ] Add Munchlax follower
 * [x] Add Egg Gift
 * [x] Add Leftovers Gift
 
