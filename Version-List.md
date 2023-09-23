@@ -51,7 +51,7 @@
 * [x] Add taxi man in Borea Glade
 * [x] Add explanation to for first time use
 * [x] Change dialogue to be more emotive and smooth
-* [ ] Clean up unavailable dialogue code
+* [x] Clean up unavailable dialogue code
 * [ ] Create special for flying taxi
 
 ## Version 0.3.1 - Munchlax Egg Gift Patch
@@ -63,7 +63,7 @@
 * [ ] Add Munchlax follower sprite
 
 ## Version 0.3.0 - Munchlax Egg Gift
-* [ ] Update Title Version
+* [x] Update Title Version
 * [x] Add ability Deep Slumber
 * [x] Add Petalburg Clearing
 * [x] Add Snorlax Blocking Path
