@@ -56,9 +56,9 @@
 * [x] Add Professor Dialogue at picnic
 * [x] Add Berry Trees
 * [x] Create Snorlax Sprites
-* [ ] Add Munchlax
+* [x] Add Munchlax
 * [ ] Add Munchlax follower
-* [ ] Add Egg Gift
+* [x] Add Egg Gift
 * [x] Add Leftovers Gift
 
 # Version 0.2
