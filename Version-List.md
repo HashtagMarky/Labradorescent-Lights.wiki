@@ -8,10 +8,12 @@
 * [ ] Lapras Encounter in Borea (with Blue there)
 * [ ] Replace Surf Blob with Lapras
 
-## Version 0.x.x - Extra Pokémon
+## Version 0.x.x - Character Additions
 * [ ] Add Fennekin Line
 * [ ] Add Chimchar Line
 * [ ] Add Carbink & Diancie
+* [ ] Rename/add mentions of MOM/Lauren
+* [ ] Remake Samuel Sprites
 
 # Version 0.5
 ## Version 0.5.0 - Noctoenix
@@ -78,8 +80,6 @@
 * [x] Rename the Professor Birch to Professor Ignatius
 * [x] Rewrite remnant Littleroot Scripts
 * [x] Rename Norman to Samuel
-* [ ] Rename/add mentions of MOM/Lauren
-* [ ] Remake Samuel Sprites
 * [x] Remake Lauren Sprites
 
 ## Version 0.2.2 - The Purple Lapras (Part 1)
