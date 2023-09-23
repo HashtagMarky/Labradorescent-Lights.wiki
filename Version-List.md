@@ -74,6 +74,7 @@
 * [ ] Merge **_ghoulslash_** Stair Warps
 * [ ] Merge **_ghoulslash_** Toggle Trainer Sight
 * [ ] Merge **_ghoulslash_** Trainer See Scripts
+* [ ] Add 2-in-1 Bike
 
 ## Version 0.4.0 - Debug Menu
 * [ ] Create Debug Menu
