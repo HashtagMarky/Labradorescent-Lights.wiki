@@ -60,7 +60,7 @@
 * [x] Differentiate between Oran and Pecha harvest
 * [x] Prevent replanting of berries
 * [ ] Add Ability Ravenous
-* [ ] Add Munchlax follower sprite
+* [x] Add Munchlax follower sprite
 
 ## Version 0.3.0 - Munchlax Egg Gift
 * [x] Update Title Version
