@@ -14,7 +14,8 @@
 * [ ] Add Carbink & Diancie
 
 # Version 0.5
-## Version 0.x.x - Noctoenix
+## Version 0.5.0 - Noctoenix
+* [ ] Update Title Version
 * [ ] Add Glade Passage
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
 * [ ] Add Ability Grounded
@@ -36,6 +37,7 @@
 * [ ] Add battle background for Labradorescent Lights
 
 ## Version 0.4.0 - Battle Quality
+* [ ] Update Title Version
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
 * [ ] Add Press B to run from battle
