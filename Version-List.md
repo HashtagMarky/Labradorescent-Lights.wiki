@@ -53,10 +53,7 @@
 * [ ] Merge **_ghoulslash_** Quest Menu
 * [ ] Add Quests up to Petalburg Clearing
 
-## Version 0.4.1 - Debug Menu
-* [ ] Create Debug Menu
-
-## Version 0.4.0 - Game Quality
+## Version 0.4.1 - Game Quality
 * [ ] Merge **_ghoulslash_** Auto Run
 * [ ] Merge **_ghoulslash_** Bag Sort
 * [ ] Merge **_ghoulslash_** Customer Givemon
@@ -77,6 +74,11 @@
 * [ ] Merge **_ghoulslash_** Stair Warps
 * [ ] Merge **_ghoulslash_** Toggle Trainer Sight
 * [ ] Merge **_ghoulslash_** Trainer See Scripts
+
+## Version 0.4.0 - Debug Menu
+* [ ] Create Debug Menu
+* [ ] Create Multichoice List of scripts to run
+* [ ] Create Give Pokemon, Item and Flag Lists
 
 # Version 0.3
 ## Version 0.3.2 - Flying Taxi Patch
