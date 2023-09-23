@@ -15,6 +15,10 @@
 * [ ] Rename/add mentions of MOM/Lauren
 * [ ] Remake Samuel Sprites
 
+## Version 0.x.x - Flying Taxi Patch
+* [ ] Create special for flying taxi
+
+
 # Version 0.5
 ## Version 0.5.0 - Noctoenix
 * [ ] Update Title Version
@@ -52,7 +56,6 @@
 * [x] Add explanation to for first time use
 * [x] Change dialogue to be more emotive and smooth
 * [x] Clean up unavailable dialogue code
-* [ ] Create special for flying taxi
 
 ## Version 0.3.1 - Munchlax Egg Gift Patch
 * [x] Fix Snorlax Entrance
