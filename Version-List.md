@@ -9,10 +9,14 @@
 * [ ] Replace Surf Blob with Lapras
 
 ## Version 0.x.x - Noctoenix
-* [ ] Add Glade Passage Pass
+* [ ] Add Glade Passage
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
-* [ ] Add encounters of Bolinba in the cave with ability 'Grounded'
-* [ ] Add evolution of Noctoenix with ability that causes form change
+* [ ] Add Ability Grounded
+* [ ] Add Ability ___
+* [ ] Add Bolinba, Grounded, Woobat Cry
+* [ ] Add Noctoenix, ___, Swoobat Cry
+* [ ] Add evolution of Bolinba to Noctoenix via Item
+* [ ] Add encounters of Bolinba in Glade Passage
 
 ## Version 0.x.x - Extra Pokémon
 * [ ] Add Fennekin Line
@@ -46,6 +50,7 @@
 * [x] Initiate on Clearing Entrance
 * [x] Differentiate between Oran and Pecha harvest
 * [x] Prevent replanting of berries
+* [ ] Add Ability Ravenous
 
 ## Version 0.3.0 - Munchlax Egg Gift
 * [ ] Update Title Version
