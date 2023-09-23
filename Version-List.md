@@ -32,22 +32,51 @@
 * [ ] Add encounters of Bolinba in Glade Passage
 
 # Version 0.4
-## Version 0.4.2 - Instrumental Improvements
+## Version 0.4.5 - Instrumental Improvements
 * [ ] Add DPPt Music
 
-## Version 0.4.1 - Labradorescent Lights
+## Version 0.4.4 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
 * [ ] Have ability trigger weather effect in battle
 * [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
 * [ ] Add battle background for Labradorescent Lights
 
-## Version 0.4.0 - Battle Quality
+## Version 0.4.3 - Battle Quality
 * [ ] Update Title Version
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
 * [ ] Add Press B to run from battle
 * [ ] Add Press B to not learn moves
+
+## Version 0.4.2 - Quest Menu
+* [ ] Merge **_ghoulslash_** Quest Menu
+* [ ] Add Quests up to Petalburg Clearing
+
+## Version 0.4.1 - Debug Menu
+* [ ] Create Debug Menu
+
+## Version 0.4.0 - Game Quality
+* [ ] Merge **_ghoulslash_** Auto Run
+* [ ] Merge **_ghoulslash_** Bag Sort
+* [ ] Merge **_ghoulslash_** Customer Givemon
+* [ ] Merge **_ghoulslash_** DexNav
+* [ ] Merge **_ghoulslash_** Disable Catching and Bag Use in Battle
+* [ ] Merge **_ghoulslash_** Fast Surfing
+* [ ] Merge **_ghoulslash_** Fog
+* [ ] Merge **_ghoulslash_** Item Description Header
+* [ ] Merge **_ghoulslash_** Map Preview
+* [ ] Merge **_ghoulslash_** Mart Badges
+* [ ] Merge **_ghoulslash_** Plural Give Item
+* [ ] Merge **_ghoulslash_** Pokecentre Disregard Eggs
+* [ ] Merge **_ghoulslash_** Register LR
+* [ ] Merge **_ghoulslash_** Repeated Field Medicine Use
+* [ ] Merge **_ghoulslash_** Rival
+* [ ] Merge **_ghoulslash_** Snow Fix
+* [ ] Merge **_ghoulslash_** Signpost
+* [ ] Merge **_ghoulslash_** Stair Warps
+* [ ] Merge **_ghoulslash_** Toggle Trainer Sight
+* [ ] Merge **_ghoulslash_** Trainer See Scripts
 
 # Version 0.3
 ## Version 0.3.2 - Flying Taxi Patch
