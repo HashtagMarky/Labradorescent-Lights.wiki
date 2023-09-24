@@ -53,9 +53,11 @@
 * [ ] Add Press B to run from battle
 * [ ] Add Press B to not learn moves
 
-## Version 0.4.2 - Quest Menu
+## Version 0.4.2 - Quest System
 * [ ] Merge **_ghoulslash_** Quest Menu
 * [ ] Add Quests up to Petalburg Clearing
+* [ ] Change PC Move Items to Quest Menu
+* [ ] Enter straight to Move Pokemon from SOMEONE'S PC
 
 ## Version 0.4.1 - Game Quality
 * [x] Merge **_ghoulslash_** Auto Run
