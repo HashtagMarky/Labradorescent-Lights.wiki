@@ -54,7 +54,7 @@
 * [ ] Add Quests up to Petalburg Clearing
 
 ## Version 0.4.1 - Game Quality
-* [ ] Merge **_ghoulslash_** Auto Run
+* [x] Merge **_ghoulslash_** Auto Run
 * [ ] Merge **_ghoulslash_** Bag Sort
 * [ ] Merge **_ghoulslash_** Customer Givemon
 * [ ] Merge **_ghoulslash_** DexNav
