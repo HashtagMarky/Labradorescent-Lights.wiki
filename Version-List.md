@@ -1,4 +1,8 @@
 # Version 0.x
+## Version 0.x.x - Text Colours
+* [ ] Change player name text colour
+* [ ] Change rival name text colour
+
 ##  Version 0.x.x - The Purple Lapras (Part 2)
 * [ ] Add Purple Lapras Sprite
 * [ ] Add flags for dialogue options and Lapras
