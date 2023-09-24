@@ -81,9 +81,10 @@
 * [ ] Add 2-in-1 Bike
 
 ## Version 0.4.0 - Debug Menu
-* [ ] Create Debug Menu
-* [ ] Create Multichoice List of scripts to run
-* [ ] Create Give Pokemon, Item and Flag Lists
+* [x] Add Debug Man
+* [x] Add Coloured Text
+* [x] Add ability to add debug scripts
+* [x] Add ability to cycle through scripts
 
 # Version 0.3
 ## Version 0.3.2 - Flying Taxi Patch
