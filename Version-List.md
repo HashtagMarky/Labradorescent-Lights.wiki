@@ -3,8 +3,9 @@
 * [ ] Change player name text colour
 * [ ] Change rival name text colour
 
-##  Version 0.x.x - Queen of Disasters
+##  Version 0.x.x - Queen of Disasters/Calamity Queen
 * [ ] Add Queen Absol Form (Mega)
+* [ ] Change Disaster Pokemon to Calamity Pokemon
 * [ ] Add Absol Cries to Borea Glade
 * [ ] Add Story
 * [ ] Blue mention how doesn’t want to stay in Hoenn because of bad omens.
