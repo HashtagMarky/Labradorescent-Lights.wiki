@@ -76,12 +76,12 @@
 ## Version 0.4.1 - Game Quality
 * [x] Merge **_ghoulslash_** Auto Run
 * [ ] Merge **_ghoulslash_** Bag Sort
-* [ ] Merge **_ghoulslash_** Customer Givemon
+* [x] Merge **_ghoulslash_** Customer Givemon
 * [ ] Merge **_ghoulslash_** DexNav
-* [ ] Merge **_ghoulslash_** Disable Catching and Bag Use in Battle
+* [x] Merge **_ghoulslash_** Disable Catching and Bag Use in Battle
 * [ ] Merge **_ghoulslash_** Fast Surfing
 * [ ] Merge **_ghoulslash_** Fog
-* [ ] Merge **_ghoulslash_** Item Description Header
+* [x] Merge **_ghoulslash_** Item Description Header
 * [ ] Merge **_ghoulslash_** Map Preview
 * [ ] Merge **_ghoulslash_** Mart Badges
 * [ ] Merge **_ghoulslash_** Plural Give Item
