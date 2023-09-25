@@ -3,10 +3,15 @@
 * [ ] Change player name text colour
 * [ ] Change rival name text colour
 
-##  Version 0.x.x - Disaster Queen
+##  Version 0.x.x - Queen of Disasters
 * [ ] Add Queen Absol Form (Mega)
 * [ ] Add Absol Cries to Borea Glade
 * [ ] Add Story
+* [ ] Blue mention how doesn’t want to stay in Hoenn because of bad omens.
+* [ ] Interviewer mentioning sighting of Absol/Disaster Pokemon
+* [ ] Hunter trying to find the Absol to save HOENN
+* [ ] Borea Heights where Absol Resides
+* [ ] Remake Borea Glade to include mountains.
 
 ##  Version 0.x.x - The Purple Lapras (Part 2)
 * [ ] Add Purple Lapras Sprite
