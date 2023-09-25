@@ -3,7 +3,7 @@
 * [ ] Change player name text colour
 * [ ] Change rival name text colour
 
-##  Version 0.x.x - Queen of Disasters/Calamity Queen
+##  Version 0.x.x - Calamity Queen
 * [ ] Add Queen Absol Form (Mega)
 * [ ] Change Disaster Pokemon to Calamity Pokemon
 * [ ] Add Absol Cries to Borea Glade
@@ -15,6 +15,7 @@
 * [ ] Remake Borea Glade to include mountains
 * [ ] Signature Ability, Calamity, Lowers Defences on Entry
 * [ ] Dark & Psychic Type
+* [ ] Update Movepool
 
 ##  Version 0.x.x - The Purple Lapras (Part 2)
 * [ ] Add Purple Lapras Sprite
