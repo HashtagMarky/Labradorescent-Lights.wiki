@@ -55,6 +55,8 @@
 * [ ] Add DPPt Music
 * [ ] Borea Glade uses Twinleaf Music
 * [ ] Samuel Battle Using Cynthia Music
+* [ ] Merge **_ghoulslash_** Map Preview
+* [ ] Add Previews for Routes, Town, Cave & Forest
 
 ## Version 0.4.4 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
