@@ -13,9 +13,10 @@
 * [ ] Hunter trying to find the Absol to save HOENN
 * [ ] Borea Heights where Absol Resides
 * [ ] Remake Borea Glade to include mountains
-* [ ] Signature Ability, Calamity, Lowers Defences on Entry
-* [ ] Dark & Psychic Type
+* [ ] Signature Ability, Bad Omen, Lowers Defences on Entry
+* [ ] Dark & Psychic/Fairy Type
 * [ ] Update Movepool
+* [ ] Create Signature Move that lowers defences further (5 PP, 90% Accuracy, Can’t be used twice (Protect), Two turn, (Future Sight) 160BP)
 
 ##  Version 0.x.x - The Purple Lapras (Part 2)
 * [ ] Add Purple Lapras Sprite
@@ -52,6 +53,8 @@
 # Version 0.4
 ## Version 0.4.5 - Instrumental Improvements
 * [ ] Add DPPt Music
+* [ ] Borea Glade uses Twinleaf Music
+* [ ] Samuel Battle Using Cynthia Music
 
 ## Version 0.4.4 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
