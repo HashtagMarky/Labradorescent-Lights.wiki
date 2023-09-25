@@ -16,7 +16,7 @@
 * [ ] Signature Ability, Bad Omen, Lowers Defences on Entry
 * [ ] Dark & Psychic/Fairy Type
 * [ ] Update Movepool
-* [ ] Create Signature Move that lowers defences further (5 PP, 90% Accuracy, Can’t be used twice (Protect), Two turn, (Future Sight) 160BP)
+* [ ] Create Signature Move that lowers defences further (5 PP, 90% Accuracy, Can’t be used twice (Protect), Two turn, (Future Sight) 160BP, Hits using Weakest Defence)
 
 ##  Version 0.x.x - The Purple Lapras (Part 2)
 * [ ] Add Purple Lapras Sprite
