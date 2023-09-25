@@ -12,7 +12,8 @@
 * [ ] Interviewer mentioning sighting of Absol/Disaster Pokemon
 * [ ] Hunter trying to find the Absol to save HOENN
 * [ ] Borea Heights where Absol Resides
-* [ ] Remake Borea Glade to include mountains.
+* [ ] Remake Borea Glade to include mountains
+* [ ] Signature Ability, Super Luck
 
 ##  Version 0.x.x - The Purple Lapras (Part 2)
 * [ ] Add Purple Lapras Sprite
