@@ -88,9 +88,7 @@
 * [ ] Merge **_ghoulslash_** Fog
 * [x] Merge **_ghoulslash_** Item Description Header
 * [ ] Merge **_ghoulslash_** Map Preview
-* [ ] Merge **_ghoulslash_** Mart Badges
-* [ ] Merge **_ghoulslash_** Plural Give Item
-* [ ] Merge **_ghoulslash_** Pokecentre Disregard Eggs
+* [x] Merge **_ghoulslash_** Mart Badges
 * [ ] Merge **_ghoulslash_** Register LR
 * [ ] Merge **_ghoulslash_** Repeated Field Medicine Use
 * [ ] Merge **_ghoulslash_** Rival
