@@ -72,38 +72,37 @@
 * [ ] Add Press B to run from battle
 * [ ] Add Press B to not learn moves
 
-## Version 0.4.2 - Quest System
-* [ ] Merge **_ghoulslash_** Quest Menu
-* [ ] Add Quests up to Petalburg Clearing
-* [ ] Change PC Move Items to Quest Menu
-* [ ] Enter straight to Move Pokemon from SOMEONE'S PC
-
-## Version 0.4.1 - Game Quality
-* [x] Merge **_ghoulslash_** Auto Run
+## Version 0.4.2 - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
-* [x] Merge **_ghoulslash_** Customer Givemon
 * [ ] Merge **_ghoulslash_** DexNav
-* [x] Merge **_ghoulslash_** Disable Catching and Bag Use in Battle
 * [ ] Merge **_ghoulslash_** Fast Surfing
 * [ ] Merge **_ghoulslash_** Fog
-* [x] Merge **_ghoulslash_** Item Description Header
 * [ ] Merge **_ghoulslash_** Map Preview
-* [x] Merge **_ghoulslash_** Mart Badges
 * [ ] Merge **_ghoulslash_** Register LR
-* [ ] Merge **_ghoulslash_** Repeated Field Medicine Use
 * [ ] Merge **_ghoulslash_** Rival
-* [ ] Merge **_ghoulslash_** Snow Fix
 * [ ] Merge **_ghoulslash_** Signpost
 * [ ] Merge **_ghoulslash_** Stair Warps
 * [ ] Merge **_ghoulslash_** Toggle Trainer Sight
 * [ ] Merge **_ghoulslash_** Trainer See Scripts
 * [ ] Add 2-in-1 Bike
 
+## Version 0.4.1 - Quest System
+* [x] Merge Unbound Quest Menu
+* [ ] Add Quests up to Petalburg Clearing
+* [ ] Change PC Move Items to Quest Menu
+* [ ] Enter straight to Move Pokemon from SOMEONE'S PC
+
 ## Version 0.4.0 - Debug Menu
 * [x] Add Debug Man
 * [x] Add Coloured Text
 * [x] Add ability to add debug scripts
 * [x] Add ability to cycle through scripts
+* [x] Merge **_ghoulslash_** Auto Run
+* [x] Merge **_ghoulslash_** Custom Givemon
+* [x] Merge **_ghoulslash_** Disable Catching and Bag Use in Battle
+* [x] Merge **_ghoulslash_** Item Description Header
+* [x] Merge **_ghoulslash_** Mart Badges
+* [x] Merge **_ghoulslash_** Repeated Field Medicine Use
 
 # Version 0.3
 ## Version 0.3.2 - Flying Taxi Patch
