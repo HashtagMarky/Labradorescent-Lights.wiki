@@ -93,6 +93,7 @@
 ## Version 0.4.1 - Quest System
 * [x] Merge Unbound Quest Menu
 * [x] Add Quests up to Petalburg Clearing
+* [x] Update Gym Theme to DPPt
 * [ ] Change PC Move Items to Quest Menu
 * [ ] Enter straight to Move Pokemon from SOMEONE'S PC
 
