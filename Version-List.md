@@ -46,7 +46,7 @@
 * [ ] Add encounters of Bolinba in Glade Passage
 
 # Version 0.5
-## Version 0.5.4 - Labradorescent Lights
+## Version 0.5.4 - Labradorescent Lights Update
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
 * [ ] Have ability trigger weather effect in battle
@@ -81,7 +81,7 @@
 * [ ] Add triggers for TEAM_MAGMA
 * [ ] Add triggers for SELENIC_SPIRIT
 
-## Version 0.5.0 - LAB. LIGHTS Visuals
+## Version 0.5.0 - Labradorescent Lights
 * [ ] Update Title Version
 * [ ] Update Copyright Screen
 * [ ] Update Title Screen
