@@ -38,8 +38,8 @@
 * [ ] Create special for flying taxi
 
 
-# Version 0.5
-## Version 0.5.0 - Noctoenix
+# Version 0.6
+## Version 0.6.0 - Noctoenix
 * [ ] Update Title Version
 * [ ] Add Glade Passage
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
@@ -50,22 +50,22 @@
 * [ ] Add evolution of Bolinba to Noctoenix via Item
 * [ ] Add encounters of Bolinba in Glade Passage
 
-# Version 0.4
-## Version 0.4.5 - Labradorescent Lights
+# Version 0.5
+## Version 0.4.3 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
 * [ ] Have ability trigger weather effect in battle
 * [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
 * [ ] Add battle background for Labradorescent Lights
 
-## Version 0.4.4 - Battle Quality
+## Version 0.4.2 - Battle Quality
 * [ ] Update Title Version
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
 * [ ] Add Press B to run from battle
 * [ ] Add Press B to not learn moves
 
-## Version 0.4.3 - Game Quality
+## Version 0.4.1 - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
 * [ ] Merge **_ghoulslash_** DexNav
 * [ ] Merge **_ghoulslash_** Fast Surfing
@@ -79,12 +79,19 @@
 * [ ] Merge **_ghoulslash_** Trainer See Scripts
 * [ ] Add 2-in-1 Bike
 
+## Version 0.5.0
+* [ ] Update Title Version
+* [ ] Update Copyright Screen
+* [ ] Update Title Screen
+* [ ] Update Title Screen Music
+
+# Version 0.4
 ## Version 0.4.2 - Instrumental Improvements
 * [x] Add DPPt Music
 * [x] Borea Glade uses Twinleaf Music
-* [ ] Samuel Battle Using Cynthia Music
-* [ ] Samuel Trainer Class to Master
-* [ ] Samuel Gym dialogue
+* [x] Samuel Battle Using Cynthia Music
+* [x] Samuel Trainer Class to Master
+* [x] Samuel Gym dialogue
 * [ ] Merge **_ghoulslash_** Map Preview
 * [ ] Add Previews for Routes, Town, Cave & Forest
 
