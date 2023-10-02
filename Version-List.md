@@ -5,12 +5,7 @@
 
 ##  Version 0.x.x - Calamity Queen
 * [ ] Add Queen Absol Form (Mega)
-* [ ] Change Disaster Pokemon to Calamity Pokemon
-* [ ] Add Absol Cries to Borea Glade
 * [ ] Add Story
-* [ ] Blue mention how doesn’t want to stay in Hoenn because of bad omens.
-* [ ] Interviewer mentioning sighting of Absol/Disaster Pokemon
-* [ ] Hunter trying to find the Absol to save HOENN
 * [ ] Borea Heights where Absol Resides
 * [ ] Remake Borea Glade to include mountains
 * [ ] Signature Ability, Bad Omen, Lowers Defences on Entry
@@ -51,21 +46,21 @@
 * [ ] Add encounters of Bolinba in Glade Passage
 
 # Version 0.5
-## Version 0.4.3 - Labradorescent Lights
+## Version 0.5.4 - Labradorescent Lights
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
 * [ ] Have ability trigger weather effect in battle
 * [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
 * [ ] Add battle background for Labradorescent Lights
 
-## Version 0.4.2 - Battle Quality
+## Version 0.5.3 - Battle Quality
 * [ ] Update Title Version
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
 * [ ] Add Press B to run from battle
 * [ ] Add Press B to not learn moves
 
-## Version 0.4.1 - Game Quality
+## Version 0.5.2 - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
 * [ ] Merge **_ghoulslash_** DexNav
 * [ ] Merge **_ghoulslash_** Fast Surfing
@@ -79,24 +74,43 @@
 * [ ] Merge **_ghoulslash_** Trainer See Scripts
 * [ ] Add 2-in-1 Bike
 
-## Version 0.5.0
+## Version 0.5.1 Quest System Patch
+* [ ] Add triggers for LAB_LIGHTS
+* [ ] Add triggers for PKMN_LEAGUE
+* [ ] Add triggers for TEAM_AQUA
+* [ ] Add triggers for TEAM_MAGMA
+* [ ] Add triggers for SELENIC_SPIRIT
+
+## Version 0.5.0 - LAB. LIGHTS Visuals
 * [ ] Update Title Version
 * [ ] Update Copyright Screen
 * [ ] Update Title Screen
 * [ ] Update Title Screen Music
+* [ ] Update Version Text
+* [ ] Merge **_ghoulslash_** Map Preview
+* [ ] Add Previews for Routes, Town, Cave & Forest
 
 # Version 0.4
+## Version 0.4.3 - Calamity Preparation
+* [x] Change Disaster Pokemon to Calamity Pokemon
+* [x] Add Absol Cries to Borea Glade
+* [x] Blue mention how doesn’t want to stay in Hoenn because of bad omens.
+* [x] Interviewer mentioning sighting of Absol/Disaster Pokemon
+* [x] Hunter trying to find the Absol to save HOENN
+
 ## Version 0.4.2 - Instrumental Improvements
 * [x] Add DPPt Music
 * [x] Borea Glade uses Twinleaf Music
 * [x] Samuel Battle Using Cynthia Music
 * [x] Samuel Trainer Class to Master
 * [x] Samuel Gym dialogue
-* [ ] Merge **_ghoulslash_** Map Preview
-* [ ] Add Previews for Routes, Town, Cave & Forest
 
 ## Version 0.4.1 - Quest System Patch
-* [x] Add new quest functionality
+* [x] Add functionality for LAB_LIGHTS
+* [x] Add functionality for PKMN_LEAGUE
+* [x] Add functionality for TEAM_AQUA
+* [x] Add functionality for TEAM_MAGMA
+* [x] Add functionality for SELENIC_SPIRIT
 * [ ] Add new quest triggers
 
 ## Version 0.4.1 - Quest System
