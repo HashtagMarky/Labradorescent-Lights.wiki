@@ -83,6 +83,8 @@
 * [x] Add DPPt Music
 * [x] Borea Glade uses Twinleaf Music
 * [ ] Samuel Battle Using Cynthia Music
+* [ ] Samuel Trainer Class to Master
+* [ ] Samuel Gym dialogue
 * [ ] Merge **_ghoulslash_** Map Preview
 * [ ] Add Previews for Routes, Town, Cave & Forest
 
