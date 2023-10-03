@@ -73,6 +73,8 @@
 * [ ] Merge **_ghoulslash_** Toggle Trainer Sight
 * [ ] Merge **_ghoulslash_** Trainer See Scripts
 * [ ] Add 2-in-1 Bike
+* [ ] Merge **_ghoulslash_** Map Preview
+* [ ] Add Previews for Routes, Town, Cave & Forest
 
 ## Version 0.5.1 Quest System Patch
 * [ ] Add triggers for LAB_LIGHTS
@@ -83,12 +85,14 @@
 
 ## Version 0.5.0 - Labradorescent Lights
 * [ ] Update Title Version
-* [ ] Update Copyright Screen
-* [ ] Update Title Screen
+* [x] Update Copyright Screen
+* [x] Update Title Screen Background
+* [ ] Animated Title Screen Background
+* [ ] Update Title Screen Clouds
+* [ ] Animate Title Screen Background
 * [ ] Update Title Screen Music
+* [ ] Update Main Menu
 * [ ] Update Version Text
-* [ ] Merge **_ghoulslash_** Map Preview
-* [ ] Add Previews for Routes, Town, Cave & Forest
 
 # Version 0.4
 ## Version 0.4.3 - Calamity Preparation
@@ -111,7 +115,6 @@
 * [x] Add functionality for TEAM_AQUA
 * [x] Add functionality for TEAM_MAGMA
 * [x] Add functionality for SELENIC_SPIRIT
-* [ ] Add new quest triggers
 
 ## Version 0.4.1 - Quest System
 * [x] Merge Unbound Quest Menu
