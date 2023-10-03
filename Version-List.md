@@ -90,8 +90,8 @@
 * [ ] Animated Title Screen Background
 * [ ] Update Title Screen Clouds
 * [ ] Animate Title Screen Background
-* [ ] Update Title Screen Music
-* [ ] Update Main Menu
+* [x] Update Title Screen Music
+* [x] Update Main Menu
 * [ ] Update Version Text
 
 # Version 0.4
