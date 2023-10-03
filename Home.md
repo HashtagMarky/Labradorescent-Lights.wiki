@@ -7,7 +7,7 @@ Pokémon Labradorescent Lights was forked from "_**pkedx**_" by **danenders**, a
 
 # Profiles
 | Name | Partner Pokémon | Favourite Crystal | Description |
-| --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: |
 | Asa / Aria | | Citrine & Topaz | Two ambitious Pokémon Trainers who set out on an adventure to become a Pokémon Champion. |
 | Lauren | Diancie | Labradorite | Lauren is a caring and nurturing mother who owns Selenic Spirit. Being married to a Pokémon Master, she appreciates the calming nature of her store. |
 | Samuel | Infernape | Labradorite | Samuel is a loving and supportive father, and Pokémon Master. He has taken the role of the Petalburg City Gym Leader. |
