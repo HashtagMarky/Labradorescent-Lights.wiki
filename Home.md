@@ -7,3 +7,15 @@ A beginner passion project in rom hacking, _**Pokémon Labradrescent Lights**_ i
 # Wiki Contents
 
 # Credits & Thanks
+* Danenders for producing the Pokémon Emerald DX base
+* Hyo Oppa, Wolf, Solo993, Bushbugger - Character Art
+* Carchagui, Princess Phoenix, Noobiess - Battle Backgrounds
+* PokeMerp - Day/Night system & following pokemon
+* Lunos - Many community modifications, assistance with questions, and the IV items!
+* TheXaman - Various community modificatins, debug system
+* GriffinR & the Pret Discord - Various assistance
+* Ghoulslash - Many feature branches
+* Pawwkie - Start Menu Clock & Increased RTC Speed
+* CyanSMP64 - DPPt Music Integration
+* Nielsmittertreiner - Pokémon Vanadium Version Title Screen Image
+* Pokécommunity Forum & Pret Wiki - Many other modifications
