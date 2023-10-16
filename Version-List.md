@@ -55,8 +55,8 @@
 ## Version 0.x.x - Battle Quality
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
-* [ ] Add Press B to run from battle
-* [ ] Add Press B to not learn moves
+* [x] Add Press B to run from battle
+* [ ] ~~Add Press B to not learn moves~~
 
 ## Version 0.x.x - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
