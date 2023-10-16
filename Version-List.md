@@ -112,6 +112,7 @@
 * [ ] Allow for multiple legendaries at once
 
 ## Version 0.x.x - Battle Quality
+* [ ] Edit Healthboxes to be Similar to BW
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
 * [ ] Add Press B to run from battle
