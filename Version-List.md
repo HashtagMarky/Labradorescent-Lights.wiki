@@ -25,6 +25,9 @@
 ## Version 0.x.x - Flying Taxi Patch
 * [ ] Create special for flying taxi
 
+## Version 0.x.x - Homely
+* [ ] Edit Deoxys event to include changing forms & Rayquaza
+
 ## Version 0.x.x - Noctoenix
 * [ ] Add Glade Passage
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
@@ -95,6 +98,9 @@
 * [ ] Add DPPt Summary Screen
 * [ ] Unify style and palette for Pokédex, Summary Screen, PokéNav & Quest Menu
 * [ ] Code Item Function of Quest Book and Pokédex
+* [ ] Edit when Pokédex check is called, add complete quest when completed
+* [ ] Change text to get player to let Ignatius know when Pokédex is complete.
+* [ ] Allow for multiple legendaries at once
 
 ## Version 0.x.x - Battle Quality
 * [ ] Add Ability Pop-Up in Battle
