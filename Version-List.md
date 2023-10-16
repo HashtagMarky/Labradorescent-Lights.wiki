@@ -46,25 +46,23 @@
 * [ ] Add encounters of Bolinba in Glade Passage
 
 # Version 0.5
-## Version 0.5.4 - Labradorescent Lights Update
+## Version 0.5.5 - Labradorescent Lights Update
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
 * [ ] Have ability trigger weather effect in battle
 * [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
 * [ ] Add battle background for Labradorescent Lights
 
-## Version 0.5.3 - Battle Quality
+## Version 0.5.4 - Battle Quality
 * [ ] Update Title Version
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
 * [ ] Add Press B to run from battle
 * [ ] Add Press B to not learn moves
 
-## Version 0.5.2 - Game Quality
+## Version 0.5.3 - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
 * [ ] Merge **_ghoulslash_** DexNav
-* [ ] Merge **_ghoulslash_** Fast Surfing
-* [ ] Merge **_ghoulslash_** Fog
 * [ ] Merge **_ghoulslash_** Map Preview
 * [ ] Merge **_ghoulslash_** Register LR
 * [ ] Merge **_ghoulslash_** Rival
@@ -76,12 +74,25 @@
 * [ ] Merge **_ghoulslash_** Map Preview
 * [ ] Add Previews for Routes, Town, Cave & Forest
 
+## Version 0.5.2 - Game Quality
+* [x] Reskin Aria & Asa Sprites
+* [x] Remake Rival Mom
+* [x] Remake Text Boxes
+* [x] Remake Battle Box
+* [x] Recolour Main Menu & Options Menu
+* [x] Add Party to Main Menu
+* [x] Update Rayquaza Statue
+* [x] Update Fly Blob to Swallow
+* [x] Update Quests
+* [x] Add Pokédex, Quest Book & Borealis Orb Items
+* [x] Disallow Running Indoors
+
 ## Version 0.5.1 Quest System Patch
-* [ ] Add triggers for LAB_LIGHTS
-* [ ] Add triggers for PKMN_LEAGUE
-* [ ] Add triggers for TEAM_AQUA
+* [x] Add triggers for LAB_LIGHTS
+* [x] Add triggers for PKMN_LEAGUE
+* [x] Add triggers for TEAM_AQUA
 * [ ] Add triggers for TEAM_MAGMA
-* [ ] Add triggers for SELENIC_SPIRIT
+* [x] Add triggers for SELENIC_SPIRIT
 
 ## Version 0.5.0 - Labradorescent Lights
 * [ ] Update Title Version
