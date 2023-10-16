@@ -22,20 +22,10 @@
 * [ ] Lapras Encounter in Borea (with Blue there)
 * [ ] Replace Surf Blob with Lapras
 
-## Version 0.x.x - Character Additions
-* [ ] Add Fennekin Line
-* [ ] Add Chimchar Line
-* [ ] Add Carbink & Diancie
-* [ ] Rename/add mentions of MOM/Lauren
-* [ ] Remake Samuel Sprites
-
 ## Version 0.x.x - Flying Taxi Patch
 * [ ] Create special for flying taxi
 
-
-# Version 0.6
-## Version 0.6.0 - Noctoenix
-* [ ] Update Title Version
+## Version 0.x.x - Noctoenix
 * [ ] Add Glade Passage
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
 * [ ] Add Ability Grounded
@@ -45,22 +35,27 @@
 * [ ] Add evolution of Bolinba to Noctoenix via Item
 * [ ] Add encounters of Bolinba in Glade Passage
 
-# Version 0.5
-## Version 0.5.5 - Labradorescent Lights Update
+## Version 0.x.x - Homely
+* [ ] Add backroom to homes
+* [ ] Add Two Espurr called Pedro and Leo
+* [ ] Add Infernape with same flag as Samuel
+* [ ] Add Diancie
+* [ ] Add ability to take one Espurr after they see first gym badge
+
+## Version 0.x.x - Labradorescent Lights Update
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
 * [ ] Add New LAB. LIGHTS weather effect
 * [ ] Have ability trigger weather effect in battle
 * [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
 * [ ] Add battle background for Labradorescent Lights
 
-## Version 0.5.4 - Battle Quality
-* [ ] Update Title Version
+## Version 0.x.x - Battle Quality
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
 * [ ] Add Press B to run from battle
 * [ ] Add Press B to not learn moves
 
-## Version 0.5.3 - Game Quality
+## Version 0.x.x - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
 * [ ] Merge **_ghoulslash_** DexNav
 * [ ] Merge **_ghoulslash_** Map Preview
@@ -74,7 +69,42 @@
 * [ ] Merge **_ghoulslash_** Map Preview
 * [ ] Add Previews for Routes, Town, Cave & Forest
 
-## Version 0.5.2 - Game Quality
+## Version 0.x.x - Portable PC
+* [ ] Force Lanette encounter
+* [ ] Add Portable PC (Laptop) from Lanette
+
+## Version 0.x.x - Pokédex Update
+* [ ] Code entries for Chimchar, Monferno & Infernape
+* [ ] Code entry for Carbink
+* [ ] Code entry for Diancie
+* [ ] Code entry for Espurr Line
+* [ ] Code entry for Magmortar
+* [ ] Code entry for Electrivire
+* [ ] Code entry for Queen Absol
+* [ ] Code entries for Bolinba & Nocteonix
+* [ ] Code entry for 
+* [ ] Code entry for Deoxys forms
+* [ ] Add Deoxys form change script
+* [ ] Rename Hoeen Dex to Kanto
+* [ ] Remake the Kanto Dex
+* [ ] Reorder the Hoenn Dex
+* [ ] Reorder the National Dex
+* [ ] Create Pokedex Scripts for Kanto & National
+* [ ] Add Xaman Pokédex
+* [ ] Add matchup screen which shows type resistances and weaknesses
+* [ ] Add DPPt Summary Screen
+* [ ] Unify style and palette for Pokédex, Summary Screen, PokéNav & Quest Menu
+* [ ] Code Item Function of Quest Book and Pokédex
+
+## Version 0.x.x - Battle Quality
+* [ ] Add Ability Pop-Up in Battle
+* [ ] Add Pokéball Button Press in Battle
+* [ ] Add Press B to run from battle
+* [ ] Add Press B to not learn moves
+* [ ] Remake Healthbox
+
+# Version 0.5
+## Version 0.5.3 - Game Quality
 * [x] Reskin Aria & Asa Sprites
 * [x] Remake Rival Mom
 * [x] Remake Text Boxes
@@ -87,7 +117,14 @@
 * [x] Add Pokédex, Quest Book & Borealis Orb Items
 * [x] Disallow Running Indoors
 
-## Version 0.5.1 Quest System Patch
+## Version 0.5.2 - Route 103
+* [x] Create Route 103 Mountains
+* [x] Split Route 103 into Mountains and Ground
+* [x] Add trigger preventing from leaving
+* [ ] Add Surf check
+* [ ] Add encounters to Route 103 Mountains 
+
+## Version 0.5.1 - Quest System Patch
 * [x] Add triggers for LAB_LIGHTS
 * [x] Add triggers for PKMN_LEAGUE
 * [x] Add triggers for TEAM_AQUA
