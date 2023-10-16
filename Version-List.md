@@ -25,7 +25,7 @@
 ## Version 0.x.x - Flying Taxi Patch
 * [ ] Create special for flying taxi
 
-## Version 0.x.x - Homely
+## Version 0.x.x - Deoxys
 * [ ] Edit Deoxys event to include changing forms & Rayquaza
 
 ## Version 0.x.x - Noctoenix
@@ -51,12 +51,6 @@
 * [ ] Have ability trigger weather effect in battle
 * [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
 * [ ] Add battle background for Labradorescent Lights
-
-## Version 0.x.x - Battle Quality
-* [ ] Add Ability Pop-Up in Battle
-* [ ] Add Pokéball Button Press in Battle
-* [x] Add Press B to run from battle
-* [ ] ~~Add Press B to not learn moves~~
 
 ## Version 0.x.x - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
@@ -112,12 +106,11 @@
 * [ ] Allow for multiple legendaries at once
 
 ## Version 0.x.x - Battle Quality
-* [ ] Edit Healthboxes to be Similar to BW
+* [ ] Remake Healthbox
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
-* [ ] Add Press B to run from battle
-* [ ] Add Press B to not learn moves
-* [ ] Remake Healthbox
+* [x] Add Press B to run from battle
+* [ ] ~~Add Press B to not learn moves~~
 
 # Version 0.5
 ## Version 0.5.3 - Game Quality
