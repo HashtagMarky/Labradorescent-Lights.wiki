@@ -83,6 +83,15 @@
 * [ ] Code entry for Espurr Line
 * [ ] Code entry for Magmortar
 * [ ] Code entry for Electrivire
+* [ ] Code entry for Rhyperior
+* [ ] Code entry for Mime Jr (Baby)
+* [ ] Code entry for Happiny (Baby)
+* [ ] Code entry for Budew & Roserade
+* [ ] Code entry for Weaile
+* [ ] Code entry for Ambipomb
+* [ ] Code entry for Dundunsparce
+* [ ] Code entry for Probopass
+* [ ] Code entry for Riolu & Lucario
 * [ ] Code entry for Queen Absol
 * [ ] Code entries for Bolinba & Nocteonix
 * [ ] Code entry for 
