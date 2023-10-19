@@ -107,6 +107,7 @@
 
 ## Version 0.x.x - Battle Quality
 * [ ] Remake Healthbox
+* [ ] Press Start for Move Info
 * [ ] Add Ability Pop-Up in Battle
 * [ ] Add Pokéball Button Press in Battle
 * [x] Add Press B to run from battle
