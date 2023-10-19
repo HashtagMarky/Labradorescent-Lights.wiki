@@ -113,6 +113,10 @@
 * [ ] ~~Add Press B to not learn moves~~
 
 # Version 0.5
+## Version 0.5.3 - RTC Update
+* [x] Revert in game clock to RTC in Towns, Cities and Indoors
+* [x] Add Pokémon Centre script to give option to sleep until times after healing
+
 ## Version 0.5.3 - Game Quality
 * [x] Reskin Aria & Asa Sprites
 * [x] Remake Rival Mom
