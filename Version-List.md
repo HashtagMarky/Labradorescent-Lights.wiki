@@ -120,6 +120,7 @@
 
 ## Version 0.5.3 - Game Quality
 * [x] Reskin Aria & Asa Sprites
+* [x] Force Player Character Name
 * [x] Remake Rival Mom
 * [x] Remake Text Boxes
 * [x] Remake Battle Box
