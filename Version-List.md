@@ -88,7 +88,7 @@
 * [ ] Code entry for Riolu & Lucario
 * [ ] Code entry for Queen Absol
 * [ ] Code entries for Bolinba & Nocteonix
-* [ ] Code entry for 
+* [ ] Code entry for starters
 * [ ] Code entry for Deoxys forms
 * [ ] Add Deoxys form change script
 * [ ] Rename Hoeen Dex to Kanto
