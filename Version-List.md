@@ -22,6 +22,10 @@
 * [ ] Lapras Encounter in Borea (with Blue there)
 * [ ] Replace Surf Blob with Lapras
 
+##  Version 0.x.x - Ash Ketchum
+* [ ] Add Ash Ketchum
+* [ ] Add Ash Pikachu
+
 ## Version 0.x.x - Flying Taxi Patch
 * [ ] Create special for flying taxi
 
@@ -88,8 +92,11 @@
 * [ ] Code entry for Riolu & Lucario
 * [ ] Code entry for Queen Absol
 * [ ] Code entries for Bolinba & Nocteonix
+* [ ] Code entry for Sableye evolution
 * [ ] Code entry for starters
 * [ ] Code entry for Deoxys forms
+* [ ] Code entries for Primal Reversions
+* [ ] Code entry for Queen Absol
 * [ ] Add Deoxys form change script
 * [ ] Rename Hoeen Dex to Kanto
 * [ ] Remake the Kanto Dex
