@@ -13,13 +13,21 @@
 * [ ] Update Movepool
 * [ ] Create Signature Move that lowers defences further (5 PP, 90% Accuracy, Can’t be used twice (Protect), Two turn, (Future Sight) 160BP, Hits using Weakest Defence)
 
-##  Version 0.x.x - The Purple Lapras (Part 2)
-* [ ] Add Purple Lapras Sprite
-* [ ] Add flags for dialogue options and Lapras
-* [ ] Add sighting in Slateport
-* [ ] Have sing then cause black/whiteout
-* [ ] Blue Conversation in Pokemon Centre or Outside It
-* [ ] Lapras Encounter in Borea (with Blue there)
+##  ~~Version 0.x.x - The Purple Lapras (Part 2)~~
+* [ ] ~~Add Purple Lapras Sprite~~
+* [ ] ~~Add flags for dialogue options and Lapras~~
+* [ ] ~~Add sighting in Slateport~~
+* [ ] ~~Have sing then cause black/whiteout~~
+* [ ] ~~Blue Conversation in Pokemon Centre or Outside It~~
+* [ ] ~~Lapras Encounter in Borea (with Blue there)~~
+* [ ] ~~Replace Surf Blob with Lapras~~
+
+##  Version 0.x.x - The Purple Lapras
+* [ ] Add Lauren & Samuel back sprite
+* [ ] Interject Wally's Dad sequence, end at his giving surf tool
+* [ ] Team Aqua overrun Petalburg City to replace need for submarine?
+* [ ] Lauren & Samuel barge out of Gym to protect player
+* [ ] Cutscene travelling to various battles, acting as Lauren, Samuel, then double battle.
 * [ ] Replace Surf Blob with Lapras
 
 ##  Version 0.x.x - Ash Ketchum
