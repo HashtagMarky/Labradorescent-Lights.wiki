@@ -22,12 +22,13 @@
 * [ ] ~~Lapras Encounter in Borea (with Blue there)~~
 * [ ] ~~Replace Surf Blob with Lapras~~
 
-##  Version 0.x.x - The Purple Lapras
+##  Version 0.x.x - Aqua in Petalburg
 * [ ] Add Lauren & Samuel back sprite
 * [ ] Interject Wally's Dad sequence, end at his giving surf tool
 * [ ] Team Aqua overrun Petalburg City to replace need for submarine?
+* [ ] Change Music for cutscene, Looker?
 * [ ] Lauren & Samuel barge out of Gym to protect player
-* [ ] Cutscene travelling to various battles, acting as Lauren, Samuel, then double battle.
+* [ ] Cutscene travelling to various battles, acting as Lauren, Samuel, then double battle
 * [ ] Replace Surf Blob with Lapras
 
 ##  Version 0.x.x - Ash Ketchum
