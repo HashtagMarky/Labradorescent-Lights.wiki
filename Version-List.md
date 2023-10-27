@@ -42,6 +42,8 @@
 * [ ] Edit Deoxys event to include changing forms & Rayquaza
 
 ## Version 0.x.x - Noctoenix
+* [ ] Bolinba - Flying
+* [ ] Nocteonix - Flying & Fairy/Dark
 * [ ] Add Glade Passage
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
 * [ ] Add Ability Grounded
@@ -52,8 +54,11 @@
 * [ ] Add encounters of Bolinba in Glade Passage
 
 ## Version 0.x.x - Homely
-* [ ] Add backroom to homes
-* [ ] Add Two Espurr called Pedro and Leo
+* [x] Expand 1F of Homes
+* [ ] Add Parents Bedroom to Homes
+* [ ] Add Two Espurr called Pedro and Leo, one in each home
+* [ ] Samuel & Professor Ignatius rescued them, kept one each
+* [ ] Lauren uses Meowstic in Petalburg City
 * [ ] Add Infernape with same flag as Samuel
 * [ ] Add Diancie
 * [ ] Add ability to take one Espurr after they see first gym badge
