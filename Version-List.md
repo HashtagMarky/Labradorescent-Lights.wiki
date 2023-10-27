@@ -4,12 +4,11 @@
 * [ ] Change rival name text colour
 
 ##  Version 0.x.x - Calamity Queen
-* [ ] Add Queen Absol Form (Mega)
+* [ ] Add Queen Absol Form (Mega - Dark & Psychic Type)
 * [ ] Add Story
 * [ ] Borea Heights where Absol Resides
 * [ ] Remake Borea Glade to include mountains
 * [ ] Signature Ability, Bad Omen, Lowers Defences on Entry
-* [ ] Dark & Psychic/Fairy Type
 * [ ] Update Movepool
 * [ ] Create Signature Move that lowers defences further (5 PP, 90% Accuracy, Can’t be used twice (Protect), Two turn, (Future Sight) 160BP, Hits using Weakest Defence)
 
@@ -30,6 +29,10 @@
 * [ ] Lauren & Samuel barge out of Gym to protect player
 * [ ] Cutscene travelling to various battles, acting as Lauren, Samuel, then double battle
 * [ ] Replace Surf Blob with Lapras
+* [ ] Merge Better HM Branch
+* [ ] Replace giving of HMs with Tools
+* [ ] Surf Tool - Lapras Caller
+* [ ] Flying Tool - Flying Taxi Caller
 
 ##  Version 0.x.x - Ash Ketchum
 * [ ] Add Ash Ketchum
@@ -38,12 +41,31 @@
 ## Version 0.x.x - Flying Taxi Patch
 * [ ] Create special for flying taxi
 
-## Version 0.x.x - Deoxys
-* [ ] Edit Deoxys event to include changing forms & Rayquaza
+## Version 0.x.x - Selenic Meteorite
+* [ ] Add state for showing boxes and no customers
+* [ ] Potentially add new tiles
+* [ ] Progressively add new customers and items to sell
+* [ ] Add Labradorite chunks to be sold at Selenic
+* [ ] Add Citrine & Topaz (Aria & Asa) chunks to be sold at Selenic
+* [ ] Add descriptions for Citrine & Topaz saying Aria & Asa favourites
+* [ ] Add (Gym 1) chunks to be sold at Selenic
+* [ ] Add (Gym 2) chunks to be sold at Selenic
+* [ ] Add (Gym 3) chunks to be sold at Selenic
+* [ ] Add (Professor Ignatius) chunks to be sold at Selenic
+* [ ] Add (Gym 5) chunks to be sold at Selenic
+* [ ] Add (Gym 6) chunks to be sold at Selenic
+* [ ] Add (Gym 7) chunks to be sold at Selenic
+* [ ] Add (Gym 8) chunks to be sold at Selenic
+* [ ] Add Aquamarine chunks to be sold at Selenic after obtaining Blue Orb
+* [ ] Add Carnelian chunks to be sold at Selenic after obtaining Red Orb
+* [ ] If statements to control whether they show
+* [ ] Edit Deoxys event to be family adventure with Rayquaza
+* [ ] Selenic take possession of Meteorite (Mt. Chimney?) to change Deoxys forms
+* [ ] Complete Stones with Selenic
 
 ## Version 0.x.x - Noctoenix
 * [ ] Bolinba - Flying
-* [ ] Nocteonix - Flying & Fairy/Dark
+* [ ] Nocteonix - Flying & Fairy Type
 * [ ] Add Glade Passage
 * [ ] Add mining twins at the entrances in Petalburg and Borea Glade that block the entrance
 * [ ] Add Ability Grounded
@@ -56,19 +78,26 @@
 ## Version 0.x.x - Homely
 * [x] Expand 1F of Homes
 * [ ] Add Parents Bedroom to Homes
-* [ ] Add Two Espurr called Pedro and Leo, one in each home
+* [ ] Add two Espurr, male and female called Pedro and Leo, one in each home
 * [ ] Samuel & Professor Ignatius rescued them, kept one each
 * [ ] Lauren uses Meowstic in Petalburg City
 * [ ] Add Infernape with same flag as Samuel
 * [ ] Add Diancie
-* [ ] Add ability to take one Espurr after they see first gym badge
+* [ ] Samuel goes home after Gym 4
+* [ ] Espurr evolve after Gym 4, mention after trip home
+* [ ] Warp home after Wally's Dad gives surf tool
 
 ## Version 0.x.x - Labradorescent Lights Update
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
+* [ ] Make Rayquaza Dragon & Ice Type
 * [ ] Add New LAB. LIGHTS weather effect
 * [ ] Have ability trigger weather effect in battle
-* [ ] Labradorescnt Lights boost Dragon and Flying Type, and weaken Fire, Water, Ground and Electric Type
+* [ ] Labradorescnt Lights boost Dragon and Ice Type, and weaken Fire, Water, Ground and Electric Type & others similarly to thick fat
 * [ ] Add battle background for Labradorescent Lights
+* [ ] Aria & Asa double battle with Rayquaza against Groundon & Kyogre (or 1v2)
+* [ ] Force loss against them, then with Rayquaza
+* [ ] Create Borea Glade & Snowy Borea Glade Tileset & Rayquaza Statue (Change statue to snow covered statue text)
+* [ ] BoreaGladeState Variable to load snowy variation
 
 ## Version 0.x.x - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
@@ -85,7 +114,8 @@
 * [ ] Add Previews for Routes, Town, Cave & Forest
 
 ## Version 0.x.x - Portable PC
-* [ ] Force Lanette encounter
+* [ ] Lanette's PC from beginning of game
+* [ ] Force Lanette encounter, mention how she runs PC
 * [ ] Add Portable PC (Laptop) from Lanette
 
 ## Version 0.x.x - Pokédex Update
