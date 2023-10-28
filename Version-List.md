@@ -35,8 +35,10 @@
 * [ ] Flying Tool - Flying Taxi Caller
 
 ##  Version 0.x.x - Ash Ketchum
-* [ ] Add Ash Ketchum
+* [ ] Add Ash Ketchum as champion, chosen by Steven
 * [ ] Add Ash Pikachu
+* [ ] Make Wallace Sootpolis Gym Leader
+* [ ] Steven/Stephanie is ex-champion who retired early, friend of Laurens
 
 ## Version 0.x.x - Flying Taxi Patch
 * [ ] Create special for flying taxi
@@ -102,6 +104,7 @@
 * [ ] Force loss against them, then with Rayquaza
 * [ ] Create Borea Glade & Snowy Borea Glade Tileset & Rayquaza Statue (Change statue to snow covered statue text)
 * [ ] BoreaGladeState Variable to load snowy variation
+* [ ] Force capture of rayquaza before elite 4
 
 ## Version 0.x.x - Game Quality
 * [ ] Merge **_ghoulslash_** Bag Sort
@@ -159,6 +162,10 @@
 * [ ] Edit when Pokédex check is called, add complete quest when completed
 * [ ] Change text to get player to let Ignatius know when Pokédex is complete.
 * [ ] Allow for multiple legendaries at once
+* [ ] Respawn legendaries by sleeping
+* [ ] Update Ignatius check Pokédex scripts
+* [ ] Add completion of quest, with check.
+* [ ] Add quest completion check for Samuel's letter
 
 ## Version 0.x.x - Battle Quality
 * [ ] Remake Healthbox
