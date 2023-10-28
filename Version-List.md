@@ -45,8 +45,12 @@
 * [ ] Add state for showing boxes and no customers
 * [ ] Potentially add new tiles
 * [ ] Progressively add new customers and items to sell
-* [ ] Add Labradorite chunks to be sold at Selenic
-* [ ] Add Citrine & Topaz (Aria & Asa) chunks to be sold at Selenic
+* [ ] Add Subbranch for each new chunk
+* [ ] PokéNav call from clerk for each new item & subbranch
+* [ ] Change clerk dialogue
+* [ ] Add Labradorite chunks to be sold at Selenic (if closed)
+* [ ] Open Selenic after Adventure Begins! is complete
+* [ ] Add Citrine & Topaz (Aria & Asa) chunks to be sold at Selenic (after opened)
 * [ ] Add descriptions for Citrine & Topaz saying Aria & Asa favourites
 * [ ] Add (Gym 1) chunks to be sold at Selenic
 * [ ] Add (Gym 2) chunks to be sold at Selenic
@@ -56,8 +60,8 @@
 * [ ] Add (Gym 6) chunks to be sold at Selenic
 * [ ] Add (Gym 7) chunks to be sold at Selenic
 * [ ] Add (Gym 8) chunks to be sold at Selenic
-* [ ] Add Aquamarine chunks to be sold at Selenic after obtaining Blue Orb
-* [ ] Add Carnelian chunks to be sold at Selenic after obtaining Red Orb
+* [ ] Add Aquamarine chunks to be sold at Selenic after obtaining Blue Orb (new person is aqua grunt)
+* [ ] Add Carnelian chunks to be sold at Selenic after obtaining Red Orb (new person is magma grunt)
 * [ ] If statements to control whether they show
 * [ ] Edit Deoxys event to be family adventure with Rayquaza
 * [ ] Selenic take possession of Meteorite (Mt. Chimney?) to change Deoxys forms
