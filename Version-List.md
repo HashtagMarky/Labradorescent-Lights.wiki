@@ -51,7 +51,7 @@
 * [ ] Add (Gym 1) chunks to be sold at Selenic
 * [ ] Add (Gym 2) chunks to be sold at Selenic
 * [ ] Add (Gym 3) chunks to be sold at Selenic
-* [ ] Add (Professor Ignatius) chunks to be sold at Selenic
+* [ ] Add (Professor Ignatius - Prehnite) chunks to be sold at Selenic
 * [ ] Add (Gym 5) chunks to be sold at Selenic
 * [ ] Add (Gym 6) chunks to be sold at Selenic
 * [ ] Add (Gym 7) chunks to be sold at Selenic
