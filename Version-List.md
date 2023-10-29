@@ -92,6 +92,8 @@
 * [ ] Samuel goes home after Gym 4
 * [ ] Espurr evolve after Gym 4, mention after trip home
 * [ ] Warp home after Wally's Dad gives surf tool
+* [ ] Home dinner cutscene after gym 5 when asking to rest, Pokemon Jumping, Samuel serving dinner
+* [ ] Home dinner cutscene after champion, add Ognatius, rival and wife
 
 ## Version 0.x.x - Labradorescent Lights Update
 * [x] Rename Air Lock to Labradorescent Lights (LAB. LIGHTS)
