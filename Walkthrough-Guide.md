@@ -1,16 +1,6 @@
 This is a walkthrough guide for Pokémon Labradorescent Lights, to be completed to coincide with **Version 1.0** release.
 
-# Profiles
-| Name | Partner Pokémon | Favourite Crystal | Description |
-| :---: | :---: | :---: | :---: |
-| Aria & Asa | | Citrine & Topaz | Two ambitious Pokémon Trainers who set out on an adventure and must help maintain balance in the Hoenn Region. |
-| Lauren | Diancie | Labradorite | Lauren is a caring and nurturing mother who owns Selenic Spirit. Being married to a Pokémon Master, she appreciates the calming nature of her store. |
-| Samuel | Infernape | Labradorite | Samuel is a loving and supportive father, and Pokémon Master. He has taken the role of the Petalburg City Gym Leader. |
-| Professor Ignatius | Snorlax | Prehnite | Professor Ignatius is a Pokémon researcher with a laid-back personality, known for his calm and patient approach to research. He is a close friend of Samuel, caring for Asa & Aria equally. |
-| Archie | Sharpedo | Aquamarine | **REDACTED** |
-| Maxie | Camerupt | Carnelian | **REDACTED** |
-
-## Backstory
+# Backstory
 Born in Twinleaf Town of the Sinnoh Region, Samuel became a Pokémon Trainer with the one goal of being the very best, like no one ever was. After becoming the Sinnoh Champion, he ventured to the Kanto Region in search of even greater challenges.
 
 While in Kanto, Samuel befriended a Pokémon Researcher, Ignatius. The two friends began working together, researching Pokémon that were local to the region. Together they completed the Kanto Pokédex, with Ignatius officially attaining the title of a Pokémon Professor.
@@ -21,3 +11,13 @@ Merely days apart, Aria and Asa were born. They are the children of Lauren & Sam
 
 Your adventure is about to begin!
 Play as either Aria or Asa, become a Pokémon Trainer, and try to discover the legendary source of the Aurora Borealis, as you try to maintain balance in the Hoenn Region.
+
+## Profiles
+| Name | Partner Pokémon | Favourite Crystal | Description |
+| :---: | :---: | :---: | :---: |
+| Aria & Asa | | Citrine & Topaz | Two ambitious Pokémon Trainers who set out on an adventure and must help maintain balance in the Hoenn Region. |
+| Lauren | Diancie | Labradorite | Lauren is a caring and nurturing mother who owns Selenic Spirit. Being married to a Pokémon Master, she appreciates the calming nature of her store. |
+| Samuel | Infernape | Labradorite | Samuel is a loving and supportive father, and Pokémon Master. He has taken the role of the Petalburg City Gym Leader. |
+| Professor Ignatius | Snorlax | Prehnite | Professor Ignatius is a Pokémon researcher with a laid-back personality, known for his calm and patient approach to research. He is a close friend of Samuel, caring for Asa & Aria equally. |
+| Archie | Sharpedo | Aquamarine | **REDACTED** |
+| Maxie | Camerupt | Carnelian | **REDACTED** |
