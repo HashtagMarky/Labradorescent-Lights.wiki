@@ -39,6 +39,8 @@
 * [ ] Add Ash Pikachu
 * [ ] Make Wallace Sootpolis Gym Leader
 * [ ] Steven/Stephanie is ex-champion who retired early, friend of Laurens
+* [ ] Add Jessie & James & Meowth
+* [ ] Ash fight vs Team Rocket
 
 ## Version 0.x.x - Flying Taxi Patch
 * [ ] Create special for flying taxi
@@ -89,6 +91,8 @@
 * [ ] Lauren uses Meowstic in Petalburg City
 * [ ] Add Infernape with same flag as Samuel
 * [ ] Add Diancie
+* [ ] Add carpet and furniture
+* [ ] Add vertical Vigaroth and boxes to houses
 * [ ] Samuel goes home after Gym 4
 * [ ] Espurr evolve after Gym 4, mention after trip home
 * [ ] Warp home after Wally's Dad gives surf tool
