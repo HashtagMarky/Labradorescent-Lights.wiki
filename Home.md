@@ -5,8 +5,12 @@ A beginner passion project in rom hacking, _**Pokémon Labradrescent Lights**_ i
 Pokémon Labradorescent Lights was forked from the final release of "_**Pokémon Emerald DX**_" ("_**pkedx**_") by **danenders**, a derivative of the Pokémon Emerald decompilation project, "_**pokeemerald**_" by **pret**.
 
 # Wiki Contents
+* Credits & Thanks are shown [below]((https://github.com/HashtagMarky/Labradorescent-Lights/wiki#even-more-credits--thanks).
+* A list of features can be found on [this page](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Features).
+* A walkthrough guide for the game is being written to coincide with the v1.0 release. Progress can be seen [here](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Walkthrough-Guide).
+* A Demo Version of Labradorescent Lights can be found [here], with [this](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Walkthrough-Guide#Adventure-Begins) being the relevant page in the Walkthrough Guide.
 
-# Credits & Thanks
+# Even More Credits & Thanks
 * Danenders for producing the Pokémon Emerald DX base
 * Hyo Oppa, Wolf, Solo993, Bushbugger - Character Art
 * Carchagui, Princess Phoenix, Noobiess - Battle Backgrounds
