@@ -21,3 +21,5 @@ Play as either Aria or Asa, become a Pokémon Trainer, and try to discover the l
 | Professor Ignatius | Snorlax | Prehnite | Professor Ignatius is a Pokémon researcher with a laid-back personality, known for his calm and patient approach to research. He is a close friend of Samuel, caring for Asa & Aria equally. |
 | Archie | Sharpedo | Aquamarine | **REDACTED** |
 | Maxie | Camerupt | Carnelian | **REDACTED** |
+
+# Adventure Begins!
