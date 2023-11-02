@@ -8,7 +8,7 @@ Pokémon Labradorescent Lights was forked from the final release of "_**Pokémon
 * Credits & Thanks are shown [below](https://github.com/HashtagMarky/Labradorescent-Lights/wiki#even-more-credits--thanks).
 * A list of features can be found on [this page](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Features).
 * A walkthrough guide for the game is being written to coincide with the v1.0 release. Progress can be seen [here](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Walkthrough-Guide).
-* A Demo Version of _**Pokémon Labradrescent Lights**_ can be found [here], with [this](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Walkthrough-Guide#Adventure-Begins) being the relevant page in the Walkthrough Guide.
+* A Demo Version of _**Pokémon Labradrescent Lights**_ can be found [here], with [this](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Walkthrough-Guide#Adventure-Begins) being the relevant page in the Walkthrough Guide. This demo includes content up to the end of "_**Adventure Begins!**_". Saving is not be enabled.
 
 # Even More Credits & Thanks
 * Danenders for producing the Pokémon Emerald DX base
