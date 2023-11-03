@@ -1,4 +1,4 @@
-This is a walkthrough guide for Pokémon Labradorescent Lights, to be completed to coincide with **Version 1.0** release.
+This is a walkthrough guide for **Pokémon Labradorescent Lights**, to be completed to coincide with **Version 1.0** release.
 
 # Backstory
 Born in Twinleaf Town of the Sinnoh Region, Samuel became a Pokémon Trainer with the one goal of being the very best, like no one ever was. After becoming the Sinnoh Champion, he ventured to the Kanto Region in search of even greater challenges.
