@@ -22,4 +22,4 @@ Play as either Aria or Asa, become a Pokémon Trainer, and try to discover the l
 | Archie | Sharpedo | Aquamarine | **REDACTED** |
 | Maxie | Camerupt | Carnelian | **REDACTED** |
 
-# Adventure Begins!
+# Part One - Adventure Begins!
