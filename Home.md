@@ -5,7 +5,7 @@ A beginner passion project in rom hacking, _**Pokémon Labradrescent Lights**_ i
 _**Pokémon Labradrescent Lights**_ was forked from the final release of "_**Pokémon Emerald DX**_" ("_**pkedx**_") by **danenders**, a derivative of the Pokémon Emerald decompilation project, "_**pokeemerald**_" by **pret**.
 
 # Demo Version
-A demo of _**Pokémon Labradrescent Lights**_ can be found [here](https://github.com/HashtagMarky/Labradorescent-Lights/releases/tag/demo), with [this](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Walkthrough-Guide#Adventure-Begins) being the relevant page in the Wiki's Walkthrough Guide. This demo includes content up to the end of "_**Adventure Begins!**_". Saving will not be enabled.
+A demo of _**Pokémon Labradrescent Lights**_ can be found [here](https://github.com/HashtagMarky/Labradorescent-Lights/releases/tag/demo), with [this](https://github.com/HashtagMarky/Labradorescent-Lights/wiki/Walkthrough-Guide#part-one---adventure-begins) being the relevant page in the Wiki's Walkthrough Guide. This demo includes content up to the end of "_**Adventure Begins!**_". Saving will not be enabled.
 
 # Wiki Contents
 * Credits & Thanks are shown [below](https://github.com/HashtagMarky/Labradorescent-Lights/wiki#even-more-credits--thanks).
