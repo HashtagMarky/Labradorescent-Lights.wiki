@@ -97,3 +97,6 @@ When you visit the **Petalburg Gym**, you find your father standing in the lobby
 Back at the **Gym**, **Wally** can't thank you enough for helping him catch his very own Pokémon. Your father then gives you some advice: to become a strong Trainer, challenge **Gym Leader Roxanne** in **Rustboro City** before moving on to the other **Gym Leaders**. Though **Samuel** is also a **Gym Leader**, he will not accept your challenge until you have earned four **badges**. In addition, **Samuel** gives you fifteen Poké Balls to start you off on your journey. Now that you have received some Poké Balls, they can be purchased at all **Poké Marts** in the region. Buying ten Poké Balls at once, at any location, also earns you additional bonus Premier Balls. After your conversation ends, the quest _**To be a Champion!**_ will start.
 
 # Part 2
+## Petalburg City
+### The Man in Sunglasses
+As you reach the city's western limit, you are stopped by a man in sunglasses. Judging by the way you are dressed, he assumes that you're a Pokémon Trainer. However, he reconsiders after seeing your not-so-dirty clothes, determining you to be either a rookie Trainer or just an ordinary kid. He informs you that he is roaming the land in search of powerful Trainers, and apologises for taking your time before leaving for **Route 104**.
