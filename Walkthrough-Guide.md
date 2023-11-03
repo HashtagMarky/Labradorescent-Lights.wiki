@@ -22,3 +22,69 @@ Play as either **Aria** or **Asa**, become a **Pokémon Trainer**, and try to di
 | Maxie | Camerupt | Carnelian | |
 
 # Part One - Adventure Begins!
+## Home
+After meeting the **Professor Ignatius** and being introduced to the Pokémon world, the game begins in the back of a moving truck. Having just moved to **Borea Glade**, you meet your mom, **Lauren**, as you step into your new home. Head upstairs to see your new room, check your desk, and set the clock.
+
+### Quest Book
+After setting the clock, **Mom** comes upstairs to let you know that everything is finished downstairs. She also gives you a gift from your father, **Samuel**. It's a **Quest Book**! You can use this to keep track of your tasks as you adventure throughout **Hoenn**. After your conversation ends, the quest _**Adventure Begins!**_ will start.
+
+### Petalburg TV
+Return to the first floor and **Mom** excitedly calls you over to the TV; the current program just aired a segment about the **Petalburg Gym**, where your dad is the new **Gym Leader**. She then suggests visiting his friend, your new neighbour, **Professor Ignatius**.
+
+## Borea Glade
+Borea Glade is a quaint little town nestled on the lush southern edge of the Hoenn mainland. There are only a few buildings here; your home, Professor Ignatius' home, Mom's shop, called Selenic Spirit, and Professor Ignatius' Laboratory, where he conducts research on Pokémon distribution, in the south.
+
+### Professor Ignatius' House
+Having just moved to a new town, why not meet your new neighbors? Visit the house next door to meet the professor's wife, then head upstairs to meet his child. The room is empty at first, but inspect the item on the floor and **Aria**/**Asa** enters. Your new friend introduces themselves but suddenly leaves, remembering that their father, **Ignatius**, asked for help in catching a Pokémon.
+
+## Route 101
+**Route 101** is a short path that connects **Borea Glade** to **Oldale Town**, just north. The route features several patches of tall grass, however, unlike the tall grass in **Borea Glade**, this grass is a favorite hiding place of wild Pokémon.
+
+### Save the Professor!
+When you first reach the area, you find **Professor Ignatius** being chased around by a wild **Zigzagoon**! His Bag has fallen out of his reach, and he pleads with you for help. Choose one of the three Pokémon from the Poké Balls inside the professor's Bag, and use it to scare off his attacker.
+
+## Borea Glade
+### Ignatius' Lab
+After scaring off the wild Pokémon, **Ignatius** invites you back to his Laboratory. As thanks for rescuing him, he happily lets you keep the young Pokémon. He then encourages you to visit **Aria**/**Asa** on Route 103 for tips on how to be a Pokémon Trainer, but only after stopping off at **Selenic**. When you or your Pokémon need a rest, head back home and visit with **Mom** or sleep in your bed to have restore it to full health.
+
+### Selenic Spirit
+When visiting **Selenic Spirit**, the clerk will let you know that the package **Ignatius** dropped off arrived safely, and that there's even something in there for you. While still closed, the clerk will serve you and promises to contact you when new stock is gained. If it hasn't been started already, the quest _**Labradorescent Lights**_ begins.
+
+## Route 101
+To get to **Route 103**, need to take **Route 101** to **Oldale Town**. With ledges blocking the way, you must go through the tall grass to keep moving north. Pokémon can be battled, but not captured, seeing as you don't have any Poké Balls yet.
+
+## Oldale Town
+**Oldale Town** is the first settlement in the region to feature a **Pokémon Center** and a **Poké Mart**. **Pokémon Centers** can be restored your Pokémon to perfect health. The PC on the counter is always available for Trainers to organise their Pokémon. **Poké Marts** offer a wide range of items for sale, from Potions to Poké Balls. **Route 102** leads off to the west, while **Route 103** runs northward.
+
+### Free Potion!
+Speak to the woman near the southeast house. She works at the local **Poké Mart**, and shows you the way to the shop. Once there, she gives you a free Potion as part of a promotion her shop is running.
+
+### Sketch Artist
+The western exit is currently blocked off by a man who believes that he may have found some extremely rare Pokémon tracks. No one is allowed past until he has made a sketch of his discovery. 
+
+### Followers
+Near the centre of **Oldale Town** there is a girl who explains that her **Pikachu** is following her, and provides you with a tip.
+
+### An Interview
+To the west there is an interview going on, where there is a woman who strongly disapproves.
+
+## Route 103
+**Route 103** is split into two sections, the mountainous hills to the east, and the green plains to the west. The mountainous section is where **Aria**/**Asa** can be found and they challenge you to a battle, remember to use potions if things aren't going your way! After the battle, **Aria**/**Asa** heads home.
+
+## Borea Glade
+### Ignatius' Lab
+After the battle, head into **Professor Ignatius' Lab**. Inside, the professor is impressed that you managed to beat **Aria**/**Asa**, but is swiftly interrupted. A trainer arrives, who is the grandson of one of **Ignatius**' colleagues. He delivered to **Ignatius** an upgrade to a handy gadget: the **National Pokédex**! This high-tech encyclopedia instantly records information on any Pokémon you see or catch.
+
+### Meet up with Mom
+As you go to leave **Borea Glade**, you see **Mom** standing outside. She is proud that you have your own Pokémon. In preparation for your adventure, she gives you a pair of **Running Shoes**. By holding down the _B Button_, or using the _R Button_ to toggle **auto-run**, these shoes allow you to run twice as fast as the normal walking speed. Mom recommends you visit your father in **Petalburg City**, but remind you that you can use a **Flying Taxi** found inside **Pokémon Centers**, or in the centre of **Borea Glade**, in order to fly to a destination.
+
+## Route 102
+**Route 102** connects **Oldale Town** and **Petalburg City**. The patches of tall grass are home to several new wild Pokémon species.
+
+## Petalburg City
+Situated between **Route 102** to the east and **Route 104** to the west, **Petalburg City** is the first location you reach to feature a **Pokémon Gym**.
+
+### Meet up with Dad
+When you visit the **Petalburg Gym**, you find your father standing in the lobby. He is surprised that you've made it this far from home but is excited that you are becoming a Pokémon Trainer like him. A boy named **Wally** soon enters, and explains that he will be staying with relatives in nearby **Verdanturf Town**. He is afraid of becoming lonely there and asks for help in catching a Pokémon to take along. **Samuel** asks that you go with him and loans him his **Zigzagoon** and a Poké Ball. **Wally** leads you back to **Route 102**, where he successfully catches a **Ralts**.
+
+Back at the **Gym**, **Wally** can't thank you enough for helping him catch his very own Pokémon. Your father then gives you some advice: to become a strong Trainer, challenge **Gym Leader Roxanne** in **Rustboro City** before moving on to the other **Gym Leaders**. Though **Samuel** is also a **Gym Leader**, he will not accept your challenge until you have earned four **badges**. In addition, **Samuel** gives you fifteen Poké Balls to start you off on your journey. Now that you have received some Poké Balls, they can be purchased at all **Poké Marts** in the region. Buying ten Poké Balls at once, at any location, also earns you additional bonus Premier Balls.
