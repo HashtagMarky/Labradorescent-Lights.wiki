@@ -10,7 +10,7 @@ While in **Kanto**, **Samuel** met his wife-to-be, **Lauren**. With the kindest 
 Merely days apart, **Aria** and **Asa** were born. They are the children of **Lauren** & **Samuel**, and **Professor Ignatius** & his wife. Whilst **Professor Ignatius** became a father after he moved to **Borea Glade**, **Lauren & Samuel** are moving there now with their own firstborn. **Aria** and **Asa** are both strong willed individuals, true go-getters. Their love for **Pokémon**, instilled by their fathers, but their kind and loving nature, is their mother’s work.
 
 Your adventure is about to begin!
-Play as either **Aria** or **Asa**, become a **Pokémon Trainer**, and try to discover the _legendary_ source of the _**Aurora Borealis**_, as you try to maintain balance in the **Hoenn Region**.
+Play as either **Aria** or **Asa**, become a **Pokémon Trainer**, and try to discover the _legendary source_ of the _**Aurora Borealis**_, as you try to maintain balance in the **Hoenn Region**.
 
 | Name | Partner Pokémon | Favourite Crystal | Description |
 | :---: | :---: | :---: | :---: |
