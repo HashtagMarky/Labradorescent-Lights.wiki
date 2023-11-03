@@ -12,7 +12,6 @@ Merely days apart, Aria and Asa were born. They are the children of Lauren & Sam
 Your adventure is about to begin!
 Play as either Aria or Asa, become a Pokémon Trainer, and try to discover the legendary source of the Aurora Borealis, as you try to maintain balance in the Hoenn Region.
 
-## Profiles
 | Name | Partner Pokémon | Favourite Crystal | Description |
 | :---: | :---: | :---: | :---: |
 | Aria & Asa | | Citrine & Topaz | Two ambitious Pokémon Trainers who set out on an adventure and must help maintain balance in the Hoenn Region. |
