@@ -73,10 +73,17 @@ To the west there is an interview going on, where there is a woman who strongly 
 
 ## Borea Glade
 ### Ignatius' Lab
-After the battle, head into **Professor Ignatius' Lab**. Inside, the professor is impressed that you managed to beat **Aria**/**Asa**, but is swiftly interrupted. A trainer arrives, who is the grandson of one of **Ignatius**' colleagues. He delivered to **Ignatius** an upgrade to a handy gadget: the **National Pokédex**! This high-tech encyclopedia instantly records information on any Pokémon you see or catch.
+After the battle, head into **Professor Ignatius' Lab**. Inside, the professor is impressed that you managed to beat **Aria**/**Asa**, but is swiftly interrupted. A trainer arrives, who is the grandson of one of **Ignatius**' colleagues. He delivered to **Ignatius** an upgrade to a handy gadget: the **National Pokédex**! This high-tech encyclopedia instantly records information on any Pokémon you see or catch. After your conversation ends, the quest _**Gotta Catch 'Em All!**_ will start.
+
+### Samuel's Letter
+After receiving the Pokédex, the book behind **Professor Ignatius** can be read, and it contains a heartfelt letter from **Samuel**. After choosing whether to read the letter or not, you will have the choice to import all the data for the National Pokédex.
+* Note: This option is always available, but is irreversible.
 
 ### Meet up with Mom
 As you go to leave **Borea Glade**, you see **Mom** standing outside. She is proud that you have your own Pokémon. In preparation for your adventure, she gives you a pair of **Running Shoes**. By holding down the _B Button_, or using the _R Button_ to toggle **auto-run**, these shoes allow you to run twice as fast as the normal walking speed. Mom recommends you visit your father in **Petalburg City**, but remind you that you can use a **Flying Taxi** found inside **Pokémon Centers**, or in the centre of **Borea Glade**, in order to fly to a destination.
+
+### Some Soft Soil
+There is a patch of soft soil on the south coast. On your first visit, two Berry trees can be found growing here. You can now collect the fruit and the trees will disappear, allowing you to plant another Berry to continue the cycle. The amount of time needed for the new tree to fully mature and produce fruit varies based on the kind of Berry*. After obtaining a watering can, you may water the young plants at certain times to increase the Berry yield. Berries can have several useful effects, from curing status conditions to restoring health. They can even be turned into candy!
 
 ## Route 102
 **Route 102** connects **Oldale Town** and **Petalburg City**. The patches of tall grass are home to several new wild Pokémon species.
@@ -87,4 +94,6 @@ Situated between **Route 102** to the east and **Route 104** to the west, **Peta
 ### Meet up with Dad
 When you visit the **Petalburg Gym**, you find your father standing in the lobby. He is surprised that you've made it this far from home but is excited that you are becoming a Pokémon Trainer like him. A boy named **Wally** soon enters, and explains that he will be staying with relatives in nearby **Verdanturf Town**. He is afraid of becoming lonely there and asks for help in catching a Pokémon to take along. **Samuel** asks that you go with him and loans him his **Zigzagoon** and a Poké Ball. **Wally** leads you back to **Route 102**, where he successfully catches a **Ralts**.
 
-Back at the **Gym**, **Wally** can't thank you enough for helping him catch his very own Pokémon. Your father then gives you some advice: to become a strong Trainer, challenge **Gym Leader Roxanne** in **Rustboro City** before moving on to the other **Gym Leaders**. Though **Samuel** is also a **Gym Leader**, he will not accept your challenge until you have earned four **badges**. In addition, **Samuel** gives you fifteen Poké Balls to start you off on your journey. Now that you have received some Poké Balls, they can be purchased at all **Poké Marts** in the region. Buying ten Poké Balls at once, at any location, also earns you additional bonus Premier Balls.
+Back at the **Gym**, **Wally** can't thank you enough for helping him catch his very own Pokémon. Your father then gives you some advice: to become a strong Trainer, challenge **Gym Leader Roxanne** in **Rustboro City** before moving on to the other **Gym Leaders**. Though **Samuel** is also a **Gym Leader**, he will not accept your challenge until you have earned four **badges**. In addition, **Samuel** gives you fifteen Poké Balls to start you off on your journey. Now that you have received some Poké Balls, they can be purchased at all **Poké Marts** in the region. Buying ten Poké Balls at once, at any location, also earns you additional bonus Premier Balls. After your conversation ends, the quest _**To be a Champion!**_ will start.
+
+# Part 2
